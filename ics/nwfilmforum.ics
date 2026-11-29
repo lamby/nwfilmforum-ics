@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 Northwest Film Forum
 X-WR-CALNAME:🎬 Northwest Film Forum
-LAST-MODIFIED:20261128T151201Z
+LAST-MODIFIED:20261129T170039Z
 BEGIN:VEVENT
 SUMMARY:2026 Sundance Film Festival Short Film Tour
 DTSTART;TZID=America/Los_Angeles:20270104T190000
@@ -568,34 +568,6 @@ DESCRIPTION:Castration Movie is a multi-part postmodern epic by visionary
   tries to be a good person.\n\nLouise Weard\, Canada\, 2026\, ~360 min\, i
  n English\n\nhttps://nwfilmforum.org/films/castration-movie-year-of-the-hy
  aena/\n\nEstimated start: 15:20
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Late Autumn (1960)
-DTSTART;TZID=America/Los_Angeles:20261128T160000
-DTEND;TZID=America/Los_Angeles:20261128T183000
-DTSTAMP:20261129T000000Z
-UID:late-autumn-2026-11-28-16:00:00-08:00
-DESCRIPTION:The great actress and Ozu regular Setsuko Hara plays a mother 
- gently trying to persuade her daughter to marry in this glowing portrait o
- f family love and conflict—a reworking of Ozu’s 1949 masterpiece Late 
- Spring.\n\nYasujirō Ozu\, 1960\, Japan\, 128 min\, in Japanese with Engli
- sh subtitles\n\nhttps://nwfilmforum.org/films/late-autumn/\n\nEstimated st
- art: 16:20
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Late Autumn (1960)
-DTSTART;TZID=America/Los_Angeles:20261128T190000
-DTEND;TZID=America/Los_Angeles:20261128T213000
-DTSTAMP:20261129T030000Z
-UID:late-autumn-2026-11-28-19:00:00-08:00
-DESCRIPTION:The great actress and Ozu regular Setsuko Hara plays a mother 
- gently trying to persuade her daughter to marry in this glowing portrait o
- f family love and conflict—a reworking of Ozu’s 1949 masterpiece Late 
- Spring.\n\nYasujirō Ozu\, 1960\, Japan\, 128 min\, in Japanese with Engli
- sh subtitles\n\nhttps://nwfilmforum.org/films/late-autumn/\n\nEstimated st
- art: 19:20
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
@@ -1167,44 +1139,6 @@ LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tokyo Story (1953)
-DTSTART;TZID=America/Los_Angeles:20261128T153000
-DTEND;TZID=America/Los_Angeles:20261128T181000
-DTSTAMP:20261128T233000Z
-UID:tokyo-story-2026-11-28-15:30:00-08:00
-DESCRIPTION:A profoundly stirring evocation of elemental humanity and univ
- ersal heartbreak\, Tokyo Story is the crowning achievement of the unparall
- eled Yasujiro Ozu. The film\, which follows an aging couple’s journey to
-  visit their grown children in bustling postwar Tokyo\, surveys the rich a
- nd complex world of family life with the director’s customary delicacy a
- nd incisive perspective on social mores. Featuring lovely performances fro
- m Ozu regulars Chishu Ryu and Setsuko Hara\, Tokyo Story plumbs and deepen
- s the director’s recurring theme of generational conflict\, creating wha
- t is without question one of cinema’s mightiest masterpieces.\n\nYasujir
- ō Ozu\, Japan\, 1953\, 137 min\, in Japanese with English subtitles\n\nht
- tps://nwfilmforum.org/films/tokyo-story/\n\nEstimated start: 15:50
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tokyo Story (1953)
-DTSTART;TZID=America/Los_Angeles:20261128T183000
-DTEND;TZID=America/Los_Angeles:20261128T211000
-DTSTAMP:20261129T023000Z
-UID:tokyo-story-2026-11-28-18:30:00-08:00
-DESCRIPTION:A profoundly stirring evocation of elemental humanity and univ
- ersal heartbreak\, Tokyo Story is the crowning achievement of the unparall
- eled Yasujiro Ozu. The film\, which follows an aging couple’s journey to
-  visit their grown children in bustling postwar Tokyo\, surveys the rich a
- nd complex world of family life with the director’s customary delicacy a
- nd incisive perspective on social mores. Featuring lovely performances fro
- m Ozu regulars Chishu Ryu and Setsuko Hara\, Tokyo Story plumbs and deepen
- s the director’s recurring theme of generational conflict\, creating wha
- t is without question one of cinema’s mightiest masterpieces.\n\nYasujir
- ō Ozu\, Japan\, 1953\, 137 min\, in Japanese with English subtitles\n\nht
- tps://nwfilmforum.org/films/tokyo-story/\n\nEstimated start: 18:50
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tokyo Story (1953)
 DTSTART;TZID=America/Los_Angeles:20261129T153000
 DTEND;TZID=America/Los_Angeles:20261129T181000
 DTSTAMP:20261129T233000Z
@@ -1388,16 +1322,16 @@ DESCRIPTION:Back on the big screen for the first time in ages! Aardman Ani
  eetly absurd Oscar-winning shorts by visionary animator Nick Park. Full of
   stunning filmmaking and design\, clever writing and deep emotional beats
  \, this timeless program of claymation is for the kid in us all.\n\nA GRAN
- D DAY OUT (1989\, 25 mins.) Talented but unlucky inventor Wallace travels 
- with his loyal sidekick on a cheese-seeking moon quest.\n\nTHE WRONG TROUS
- ERS (1993\, 30 mins.) Wallace’s latest invention – a pair of “Techno
-  Trousers” – leads to danger from penguin supervillain Feathers McGraw
- .\n\nA CLOSE SHAVE (1995\, 30 mins.) Wallace has a new invention – a Kni
- t-O-Matic machine – and adventure looms as sheep are being rustled and p
- oor Gromit is framed. Keep your eyes peeled for Shaun the Sheep in his big
- -screen debut!\n\nNick Park\, United Kingdom\, 1989-1995\, 85 min\, in Eng
- lish\n\nhttps://nwfilmforum.org/films/wallace-gromit-the-classic-shorts-4k
- -restorations/\n\nEstimated start: 16:20
+ D DAY OUT (1989\, 25 mins.)\nTalented but unlucky inventor Wallace travels
+  with his loyal sidekick on a cheese-seeking moon quest.\n\nTHE WRONG TROU
+ SERS (1993\, 30 mins.)\nWallace’s latest invention – a pair of “Tech
+ no Trousers” – leads to danger from penguin supervillain Feathers McGr
+ aw.\n\nA CLOSE SHAVE (1995\, 30 mins.)\nWallace has a new invention – a 
+ Knit-O-Matic machine – and adventure looms as sheep are being rustled an
+ d poor Gromit is framed. Keep your eyes peeled for Shaun the Sheep in his 
+ big-screen debut!\n\nNick Park\, United Kingdom\, 1989-1995\, 85 min\, in 
+ English\n\nhttps://nwfilmforum.org/films/wallace-gromit-the-classic-shorts
+ -4k-restorations/\n\nEstimated start: 16:20
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
