@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 Northwest Film Forum
 X-WR-CALNAME:🎬 Northwest Film Forum
-LAST-MODIFIED:20261130T165622Z
+LAST-MODIFIED:20261201T163527Z
 BEGIN:VEVENT
 SUMMARY:2026 Sundance Film Festival Short Film Tour
 DTSTART;TZID=America/Los_Angeles:20270104T190000
@@ -486,6 +486,330 @@ DESCRIPTION:The 2026 Sundance Film Festival Short Film Tour provides a cur
  ng titles. This 99-minute program offers a mix of stories that highlight b
  old perspectives and next-gen storytellers.\n\nhttps://nwfilmforum.org/fil
  ms/2026-sundance-film-festival-short-film-tour/\n\nEstimated start: 19:20
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:23rd Annual Animation Show of Shows
+DTSTART;TZID=America/Los_Angeles:20270121T190000
+DTEND;TZID=America/Los_Angeles:20270121T205000
+DTSTAMP:20270122T030000Z
+UID:23rd-annual-animation-show-of-shows-2027-01-21-19:00:00-08:00
+DESCRIPTION:The ANIMATION SHOW OF SHOWS – the premier North American sho
+ wcase for animated short films – is proud to present its 23rd annual edi
+ tion\, with screenings at over 100 theaters and campuses in the U.S. and C
+ anada. Featuring 14 award-winning films by some of the most acclaimed dire
+ ctors in the world of animation\, the program offers the rare opportunity 
+ to see 11 rarely screened classic masterpieces that have won Grand Prizes 
+ at international festivals around the world. From Michaël Dudok de Wit’
+ s poignant Oscar-winning Father and Daughter\, to a hidden gem by the “K
+ ing of Indie Animation\,” Bill Plympton\, to three all-new shorts from C
+ roatia\, Switzerland\, and the U.S.\, the 23rd ANIMATION SHOW OF SHOWS is 
+ an incredible retrospective of some of the best animated shorts of the las
+ t 30 years\, as well as a peek at a new generation of filmmakers.\n\nFor t
+ hose used to streaming animated series or watching animation online\, the 
+ exquisite craft and deeply felt concerns of the filmmakers represented her
+ e – and the experience of seeing their work projected in a theater on a 
+ large screen – will come as a revelation. Whether utilizing drawings\, s
+ top-motion\, CG or – as in the case of renowned experimental filmmaker S
+ teven Woloshen – painting directly onto a three-hundred-foot-long piece 
+ of negative film\, all of the works in the show reflect the uncompromising
+  vision of their makers.\n\nWith films from a diversity of countries – i
+ ncluding Croatia\, Germany\, the U.S.\, Canada\, theNetherlands\, Mexico\,
+  the UK\, and Switzerland – this retrospective of the first 16 years of 
+ theAnimation Show of Shows reveals empathetic narratives dealing with deat
+ h\, love\, fear\, passion\,loss\, reverence\, denial\, and joy. It’s a c
+ inematic journey well worth taking.\n\nVarious Filmmakers\, Various Countr
+ ies\, 1994-2023\, 90 min\, in various languages with English subtitles\n\n
+ https://nwfilmforum.org/films/23rd-annual-animation-show-of-shows/\n\nEsti
+ mated start: 19:20
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:23rd Annual Animation Show of Shows
+DTSTART;TZID=America/Los_Angeles:20270122T190000
+DTEND;TZID=America/Los_Angeles:20270122T205000
+DTSTAMP:20270123T030000Z
+UID:23rd-annual-animation-show-of-shows-2027-01-22-19:00:00-08:00
+DESCRIPTION:The ANIMATION SHOW OF SHOWS – the premier North American sho
+ wcase for animated short films – is proud to present its 23rd annual edi
+ tion\, with screenings at over 100 theaters and campuses in the U.S. and C
+ anada. Featuring 14 award-winning films by some of the most acclaimed dire
+ ctors in the world of animation\, the program offers the rare opportunity 
+ to see 11 rarely screened classic masterpieces that have won Grand Prizes 
+ at international festivals around the world. From Michaël Dudok de Wit’
+ s poignant Oscar-winning Father and Daughter\, to a hidden gem by the “K
+ ing of Indie Animation\,” Bill Plympton\, to three all-new shorts from C
+ roatia\, Switzerland\, and the U.S.\, the 23rd ANIMATION SHOW OF SHOWS is 
+ an incredible retrospective of some of the best animated shorts of the las
+ t 30 years\, as well as a peek at a new generation of filmmakers.\n\nFor t
+ hose used to streaming animated series or watching animation online\, the 
+ exquisite craft and deeply felt concerns of the filmmakers represented her
+ e – and the experience of seeing their work projected in a theater on a 
+ large screen – will come as a revelation. Whether utilizing drawings\, s
+ top-motion\, CG or – as in the case of renowned experimental filmmaker S
+ teven Woloshen – painting directly onto a three-hundred-foot-long piece 
+ of negative film\, all of the works in the show reflect the uncompromising
+  vision of their makers.\n\nWith films from a diversity of countries – i
+ ncluding Croatia\, Germany\, the U.S.\, Canada\, theNetherlands\, Mexico\,
+  the UK\, and Switzerland – this retrospective of the first 16 years of 
+ theAnimation Show of Shows reveals empathetic narratives dealing with deat
+ h\, love\, fear\, passion\,loss\, reverence\, denial\, and joy. It’s a c
+ inematic journey well worth taking.\n\nVarious Filmmakers\, Various Countr
+ ies\, 1994-2023\, 90 min\, in various languages with English subtitles\n\n
+ https://nwfilmforum.org/films/23rd-annual-animation-show-of-shows/\n\nEsti
+ mated start: 19:20
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:23rd Annual Animation Show of Shows
+DTSTART;TZID=America/Los_Angeles:20270123T160000
+DTEND;TZID=America/Los_Angeles:20270123T175000
+DTSTAMP:20270124T000000Z
+UID:23rd-annual-animation-show-of-shows-2027-01-23-16:00:00-08:00
+DESCRIPTION:The ANIMATION SHOW OF SHOWS – the premier North American sho
+ wcase for animated short films – is proud to present its 23rd annual edi
+ tion\, with screenings at over 100 theaters and campuses in the U.S. and C
+ anada. Featuring 14 award-winning films by some of the most acclaimed dire
+ ctors in the world of animation\, the program offers the rare opportunity 
+ to see 11 rarely screened classic masterpieces that have won Grand Prizes 
+ at international festivals around the world. From Michaël Dudok de Wit’
+ s poignant Oscar-winning Father and Daughter\, to a hidden gem by the “K
+ ing of Indie Animation\,” Bill Plympton\, to three all-new shorts from C
+ roatia\, Switzerland\, and the U.S.\, the 23rd ANIMATION SHOW OF SHOWS is 
+ an incredible retrospective of some of the best animated shorts of the las
+ t 30 years\, as well as a peek at a new generation of filmmakers.\n\nFor t
+ hose used to streaming animated series or watching animation online\, the 
+ exquisite craft and deeply felt concerns of the filmmakers represented her
+ e – and the experience of seeing their work projected in a theater on a 
+ large screen – will come as a revelation. Whether utilizing drawings\, s
+ top-motion\, CG or – as in the case of renowned experimental filmmaker S
+ teven Woloshen – painting directly onto a three-hundred-foot-long piece 
+ of negative film\, all of the works in the show reflect the uncompromising
+  vision of their makers.\n\nWith films from a diversity of countries – i
+ ncluding Croatia\, Germany\, the U.S.\, Canada\, theNetherlands\, Mexico\,
+  the UK\, and Switzerland – this retrospective of the first 16 years of 
+ theAnimation Show of Shows reveals empathetic narratives dealing with deat
+ h\, love\, fear\, passion\,loss\, reverence\, denial\, and joy. It’s a c
+ inematic journey well worth taking.\n\nVarious Filmmakers\, Various Countr
+ ies\, 1994-2023\, 90 min\, in various languages with English subtitles\n\n
+ https://nwfilmforum.org/films/23rd-annual-animation-show-of-shows/\n\nEsti
+ mated start: 16:20
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:23rd Annual Animation Show of Shows
+DTSTART;TZID=America/Los_Angeles:20270124T143000
+DTEND;TZID=America/Los_Angeles:20270124T162000
+DTSTAMP:20270124T223000Z
+UID:23rd-annual-animation-show-of-shows-2027-01-24-14:30:00-08:00
+DESCRIPTION:The ANIMATION SHOW OF SHOWS – the premier North American sho
+ wcase for animated short films – is proud to present its 23rd annual edi
+ tion\, with screenings at over 100 theaters and campuses in the U.S. and C
+ anada. Featuring 14 award-winning films by some of the most acclaimed dire
+ ctors in the world of animation\, the program offers the rare opportunity 
+ to see 11 rarely screened classic masterpieces that have won Grand Prizes 
+ at international festivals around the world. From Michaël Dudok de Wit’
+ s poignant Oscar-winning Father and Daughter\, to a hidden gem by the “K
+ ing of Indie Animation\,” Bill Plympton\, to three all-new shorts from C
+ roatia\, Switzerland\, and the U.S.\, the 23rd ANIMATION SHOW OF SHOWS is 
+ an incredible retrospective of some of the best animated shorts of the las
+ t 30 years\, as well as a peek at a new generation of filmmakers.\n\nFor t
+ hose used to streaming animated series or watching animation online\, the 
+ exquisite craft and deeply felt concerns of the filmmakers represented her
+ e – and the experience of seeing their work projected in a theater on a 
+ large screen – will come as a revelation. Whether utilizing drawings\, s
+ top-motion\, CG or – as in the case of renowned experimental filmmaker S
+ teven Woloshen – painting directly onto a three-hundred-foot-long piece 
+ of negative film\, all of the works in the show reflect the uncompromising
+  vision of their makers.\n\nWith films from a diversity of countries – i
+ ncluding Croatia\, Germany\, the U.S.\, Canada\, theNetherlands\, Mexico\,
+  the UK\, and Switzerland – this retrospective of the first 16 years of 
+ theAnimation Show of Shows reveals empathetic narratives dealing with deat
+ h\, love\, fear\, passion\,loss\, reverence\, denial\, and joy. It’s a c
+ inematic journey well worth taking.\n\nVarious Filmmakers\, Various Countr
+ ies\, 1994-2023\, 90 min\, in various languages with English subtitles\n\n
+ https://nwfilmforum.org/films/23rd-annual-animation-show-of-shows/\n\nEsti
+ mated start: 14:50
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:23rd Annual Animation Show of Shows
+DTSTART;TZID=America/Los_Angeles:20270124T170000
+DTEND;TZID=America/Los_Angeles:20270124T185000
+DTSTAMP:20270125T010000Z
+UID:23rd-annual-animation-show-of-shows-2027-01-24-17:00:00-08:00
+DESCRIPTION:The ANIMATION SHOW OF SHOWS – the premier North American sho
+ wcase for animated short films – is proud to present its 23rd annual edi
+ tion\, with screenings at over 100 theaters and campuses in the U.S. and C
+ anada. Featuring 14 award-winning films by some of the most acclaimed dire
+ ctors in the world of animation\, the program offers the rare opportunity 
+ to see 11 rarely screened classic masterpieces that have won Grand Prizes 
+ at international festivals around the world. From Michaël Dudok de Wit’
+ s poignant Oscar-winning Father and Daughter\, to a hidden gem by the “K
+ ing of Indie Animation\,” Bill Plympton\, to three all-new shorts from C
+ roatia\, Switzerland\, and the U.S.\, the 23rd ANIMATION SHOW OF SHOWS is 
+ an incredible retrospective of some of the best animated shorts of the las
+ t 30 years\, as well as a peek at a new generation of filmmakers.\n\nFor t
+ hose used to streaming animated series or watching animation online\, the 
+ exquisite craft and deeply felt concerns of the filmmakers represented her
+ e – and the experience of seeing their work projected in a theater on a 
+ large screen – will come as a revelation. Whether utilizing drawings\, s
+ top-motion\, CG or – as in the case of renowned experimental filmmaker S
+ teven Woloshen – painting directly onto a three-hundred-foot-long piece 
+ of negative film\, all of the works in the show reflect the uncompromising
+  vision of their makers.\n\nWith films from a diversity of countries – i
+ ncluding Croatia\, Germany\, the U.S.\, Canada\, theNetherlands\, Mexico\,
+  the UK\, and Switzerland – this retrospective of the first 16 years of 
+ theAnimation Show of Shows reveals empathetic narratives dealing with deat
+ h\, love\, fear\, passion\,loss\, reverence\, denial\, and joy. It’s a c
+ inematic journey well worth taking.\n\nVarious Filmmakers\, Various Countr
+ ies\, 1994-2023\, 90 min\, in various languages with English subtitles\n\n
+ https://nwfilmforum.org/films/23rd-annual-animation-show-of-shows/\n\nEsti
+ mated start: 17:20
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:23rd Annual Animation Show of Shows
+DTSTART;TZID=America/Los_Angeles:20270125T173000
+DTEND;TZID=America/Los_Angeles:20270125T192000
+DTSTAMP:20270126T013000Z
+UID:23rd-annual-animation-show-of-shows-2027-01-25-17:30:00-08:00
+DESCRIPTION:The ANIMATION SHOW OF SHOWS – the premier North American sho
+ wcase for animated short films – is proud to present its 23rd annual edi
+ tion\, with screenings at over 100 theaters and campuses in the U.S. and C
+ anada. Featuring 14 award-winning films by some of the most acclaimed dire
+ ctors in the world of animation\, the program offers the rare opportunity 
+ to see 11 rarely screened classic masterpieces that have won Grand Prizes 
+ at international festivals around the world. From Michaël Dudok de Wit’
+ s poignant Oscar-winning Father and Daughter\, to a hidden gem by the “K
+ ing of Indie Animation\,” Bill Plympton\, to three all-new shorts from C
+ roatia\, Switzerland\, and the U.S.\, the 23rd ANIMATION SHOW OF SHOWS is 
+ an incredible retrospective of some of the best animated shorts of the las
+ t 30 years\, as well as a peek at a new generation of filmmakers.\n\nFor t
+ hose used to streaming animated series or watching animation online\, the 
+ exquisite craft and deeply felt concerns of the filmmakers represented her
+ e – and the experience of seeing their work projected in a theater on a 
+ large screen – will come as a revelation. Whether utilizing drawings\, s
+ top-motion\, CG or – as in the case of renowned experimental filmmaker S
+ teven Woloshen – painting directly onto a three-hundred-foot-long piece 
+ of negative film\, all of the works in the show reflect the uncompromising
+  vision of their makers.\n\nWith films from a diversity of countries – i
+ ncluding Croatia\, Germany\, the U.S.\, Canada\, theNetherlands\, Mexico\,
+  the UK\, and Switzerland – this retrospective of the first 16 years of 
+ theAnimation Show of Shows reveals empathetic narratives dealing with deat
+ h\, love\, fear\, passion\,loss\, reverence\, denial\, and joy. It’s a c
+ inematic journey well worth taking.\n\nVarious Filmmakers\, Various Countr
+ ies\, 1994-2023\, 90 min\, in various languages with English subtitles\n\n
+ https://nwfilmforum.org/films/23rd-annual-animation-show-of-shows/\n\nEsti
+ mated start: 17:50
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:23rd Annual Animation Show of Shows
+DTSTART;TZID=America/Los_Angeles:20270125T193000
+DTEND;TZID=America/Los_Angeles:20270125T212000
+DTSTAMP:20270126T033000Z
+UID:23rd-annual-animation-show-of-shows-2027-01-25-19:30:00-08:00
+DESCRIPTION:The ANIMATION SHOW OF SHOWS – the premier North American sho
+ wcase for animated short films – is proud to present its 23rd annual edi
+ tion\, with screenings at over 100 theaters and campuses in the U.S. and C
+ anada. Featuring 14 award-winning films by some of the most acclaimed dire
+ ctors in the world of animation\, the program offers the rare opportunity 
+ to see 11 rarely screened classic masterpieces that have won Grand Prizes 
+ at international festivals around the world. From Michaël Dudok de Wit’
+ s poignant Oscar-winning Father and Daughter\, to a hidden gem by the “K
+ ing of Indie Animation\,” Bill Plympton\, to three all-new shorts from C
+ roatia\, Switzerland\, and the U.S.\, the 23rd ANIMATION SHOW OF SHOWS is 
+ an incredible retrospective of some of the best animated shorts of the las
+ t 30 years\, as well as a peek at a new generation of filmmakers.\n\nFor t
+ hose used to streaming animated series or watching animation online\, the 
+ exquisite craft and deeply felt concerns of the filmmakers represented her
+ e – and the experience of seeing their work projected in a theater on a 
+ large screen – will come as a revelation. Whether utilizing drawings\, s
+ top-motion\, CG or – as in the case of renowned experimental filmmaker S
+ teven Woloshen – painting directly onto a three-hundred-foot-long piece 
+ of negative film\, all of the works in the show reflect the uncompromising
+  vision of their makers.\n\nWith films from a diversity of countries – i
+ ncluding Croatia\, Germany\, the U.S.\, Canada\, theNetherlands\, Mexico\,
+  the UK\, and Switzerland – this retrospective of the first 16 years of 
+ theAnimation Show of Shows reveals empathetic narratives dealing with deat
+ h\, love\, fear\, passion\,loss\, reverence\, denial\, and joy. It’s a c
+ inematic journey well worth taking.\n\nVarious Filmmakers\, Various Countr
+ ies\, 1994-2023\, 90 min\, in various languages with English subtitles\n\n
+ https://nwfilmforum.org/films/23rd-annual-animation-show-of-shows/\n\nEsti
+ mated start: 19:50
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:23rd Annual Animation Show of Shows
+DTSTART;TZID=America/Los_Angeles:20270126T193000
+DTEND;TZID=America/Los_Angeles:20270126T212000
+DTSTAMP:20270127T033000Z
+UID:23rd-annual-animation-show-of-shows-2027-01-26-19:30:00-08:00
+DESCRIPTION:The ANIMATION SHOW OF SHOWS – the premier North American sho
+ wcase for animated short films – is proud to present its 23rd annual edi
+ tion\, with screenings at over 100 theaters and campuses in the U.S. and C
+ anada. Featuring 14 award-winning films by some of the most acclaimed dire
+ ctors in the world of animation\, the program offers the rare opportunity 
+ to see 11 rarely screened classic masterpieces that have won Grand Prizes 
+ at international festivals around the world. From Michaël Dudok de Wit’
+ s poignant Oscar-winning Father and Daughter\, to a hidden gem by the “K
+ ing of Indie Animation\,” Bill Plympton\, to three all-new shorts from C
+ roatia\, Switzerland\, and the U.S.\, the 23rd ANIMATION SHOW OF SHOWS is 
+ an incredible retrospective of some of the best animated shorts of the las
+ t 30 years\, as well as a peek at a new generation of filmmakers.\n\nFor t
+ hose used to streaming animated series or watching animation online\, the 
+ exquisite craft and deeply felt concerns of the filmmakers represented her
+ e – and the experience of seeing their work projected in a theater on a 
+ large screen – will come as a revelation. Whether utilizing drawings\, s
+ top-motion\, CG or – as in the case of renowned experimental filmmaker S
+ teven Woloshen – painting directly onto a three-hundred-foot-long piece 
+ of negative film\, all of the works in the show reflect the uncompromising
+  vision of their makers.\n\nWith films from a diversity of countries – i
+ ncluding Croatia\, Germany\, the U.S.\, Canada\, theNetherlands\, Mexico\,
+  the UK\, and Switzerland – this retrospective of the first 16 years of 
+ theAnimation Show of Shows reveals empathetic narratives dealing with deat
+ h\, love\, fear\, passion\,loss\, reverence\, denial\, and joy. It’s a c
+ inematic journey well worth taking.\n\nVarious Filmmakers\, Various Countr
+ ies\, 1994-2023\, 90 min\, in various languages with English subtitles\n\n
+ https://nwfilmforum.org/films/23rd-annual-animation-show-of-shows/\n\nEsti
+ mated start: 19:50
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:23rd Annual Animation Show of Shows
+DTSTART;TZID=America/Los_Angeles:20270127T190000
+DTEND;TZID=America/Los_Angeles:20270127T205000
+DTSTAMP:20270128T030000Z
+UID:23rd-annual-animation-show-of-shows-2027-01-27-19:00:00-08:00
+DESCRIPTION:The ANIMATION SHOW OF SHOWS – the premier North American sho
+ wcase for animated short films – is proud to present its 23rd annual edi
+ tion\, with screenings at over 100 theaters and campuses in the U.S. and C
+ anada. Featuring 14 award-winning films by some of the most acclaimed dire
+ ctors in the world of animation\, the program offers the rare opportunity 
+ to see 11 rarely screened classic masterpieces that have won Grand Prizes 
+ at international festivals around the world. From Michaël Dudok de Wit’
+ s poignant Oscar-winning Father and Daughter\, to a hidden gem by the “K
+ ing of Indie Animation\,” Bill Plympton\, to three all-new shorts from C
+ roatia\, Switzerland\, and the U.S.\, the 23rd ANIMATION SHOW OF SHOWS is 
+ an incredible retrospective of some of the best animated shorts of the las
+ t 30 years\, as well as a peek at a new generation of filmmakers.\n\nFor t
+ hose used to streaming animated series or watching animation online\, the 
+ exquisite craft and deeply felt concerns of the filmmakers represented her
+ e – and the experience of seeing their work projected in a theater on a 
+ large screen – will come as a revelation. Whether utilizing drawings\, s
+ top-motion\, CG or – as in the case of renowned experimental filmmaker S
+ teven Woloshen – painting directly onto a three-hundred-foot-long piece 
+ of negative film\, all of the works in the show reflect the uncompromising
+  vision of their makers.\n\nWith films from a diversity of countries – i
+ ncluding Croatia\, Germany\, the U.S.\, Canada\, theNetherlands\, Mexico\,
+  the UK\, and Switzerland – this retrospective of the first 16 years of 
+ theAnimation Show of Shows reveals empathetic narratives dealing with deat
+ h\, love\, fear\, passion\,loss\, reverence\, denial\, and joy. It’s a c
+ inematic journey well worth taking.\n\nVarious Filmmakers\, Various Countr
+ ies\, 1994-2023\, 90 min\, in various languages with English subtitles\n\n
+ https://nwfilmforum.org/films/23rd-annual-animation-show-of-shows/\n\nEsti
+ mated start: 19:20
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
@@ -1179,37 +1503,6 @@ DESCRIPTION:A disturbingly prescient ecofeminist parable and a brain-wave-
  rything from our waterways to our bodies to our minds\n\nShu Lea Cheang\, 
  1994\, United Kingdom\, 79 min\, in English\n\nhttps://nwfilmforum.org/fil
  ms/wtf-with-stuff-fresh-kill/\n\nEstimated start: 19:20
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:WTO/99
-DTSTART;TZID=America/Los_Angeles:20261130T190000
-DTEND;TZID=America/Los_Angeles:20261130T210000
-DTSTAMP:20261201T030000Z
-UID:wto-99-2026-11-30-19:00:00-08:00
-DESCRIPTION:From November 30th to December 3rd 1999\, tens of thousands of
-  people occupied the streets of downtown Seattle to make known their conce
- rns about the existence of the World Trade Organization and its impacts on
-  the environment\, human rights\, and labor in the largest protests agains
- t economic globalization the US has ever seen.\n\nThe protests brought tog
- ether people from divergent sections of society—anarchists\, environment
- alists\, labor unions\, consumer protection advocates\, pro-democracy grou
- ps\, and even religious organizations. \n\nThese protestors gathered in di
- rect action hoping to dissuade world leadership from continued support of 
- the WTO and strived to focus the public’s attention to the kind of futur
- e the WTO would bring forth.\n\nBuilding from a thousand-hour archive\, wh
- ich includes more than 400 hours of never-before-seen footage\, WTO’99 r
- eanimates the ideological conflicts that drew thousands to the streets of 
- Seattle in hopes for a better future. The film is an immersive visual arti
- fact of a week that brought 40\,000 people together to warn of environment
- al collapse\, the vanishing middle class\, and what the full inclusion of 
- China in the World Trade Organization would mean for our collective future
- . The protesters—seen as a rabble-rousing nuisance at the time\, yet app
- earing prophetic today—were met with extreme violence by a militarized p
- olice force\, an all-too-fitting way to usher in a new century\; one that 
- is now defined by US failure to address climate change and increasing stat
- e aggression. \n\nIan Bell\, 2025\, United States\, 100 min\, in English\n
- \nhttps://nwfilmforum.org/films/wto-99/\n\nEstimated start: 19:20
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
