@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 Northwest Film Forum
 X-WR-CALNAME:🎬 Northwest Film Forum
-LAST-MODIFIED:20261201T163527Z
+LAST-MODIFIED:20261202T151143Z
 BEGIN:VEVENT
 SUMMARY:2026 Sundance Film Festival Short Film Tour
 DTSTART;TZID=America/Los_Angeles:20270104T190000
@@ -883,15 +883,35 @@ END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Castration Movie ⅗ Year of the Hyaena
 DTSTART;TZID=America/Los_Angeles:20261212T150000
-DTEND;TZID=America/Los_Angeles:20261212T212000
+DTEND;TZID=America/Los_Angeles:20261212T203500
 DTSTAMP:20261212T230000Z
 UID:castration-movie-year-of-the-hyaena-2026-12-12-15:00:00-08:00
 DESCRIPTION:Castration Movie is a multi-part postmodern epic by visionary 
  auteur Louise Weard. ⅗ Year of the Hyaena contains part of one chapter.
  \n\nIn Chapter iii. Chastity No Exit Virtue Cuck\, Michaela (Louise Weard)
-  tries to be a good person.\n\nLouise Weard\, Canada\, 2026\, ~360 min\, i
- n English\n\nhttps://nwfilmforum.org/films/castration-movie-year-of-the-hy
- aena/\n\nEstimated start: 15:20
+  tries to be a good person.\n\nLouise Weard\, Canada\, 2026\, 311 min\, in
+  English\n\nhttps://nwfilmforum.org/films/castration-movie-year-of-the-hya
+ ena/\n\nEstimated start: 15:20
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Dog Star Man (1964)
+DTSTART;TZID=America/Los_Angeles:20270111T190000
+DTEND;TZID=America/Los_Angeles:20270111T203500
+DTSTAMP:20270112T030000Z
+UID:dog-star-man-2027-01-11-19:00:00-08:00
+DESCRIPTION:“In DOG STAR MAN the film itself becomes a dance of editing 
+ and moves as the best silent actors do with their physical movements with 
+ arm\, leg\, to tongue and face …. The film breathes and is an organic an
+ d surging thing … it is a colossal lyrical adventure-dance of image in e
+ very variation of color.”  – Michael McClure\, Artforum\n\nStan Brakha
+ ge’s landmark anthology film Dog Star Man is nothing short of a masterpi
+ ece. Depicting\, in part\, the journey of a woodsman to chop down a tree i
+ n the snow with his canine companion\, Dog Star Man manages to transcend t
+ he everyday and become a cosmological experience that had not been put to 
+ film up to that point.\n\nImages sourced from By Brakhage: An Anthology\n
+ \nStan Brakhage\, United States\, 1964\, 75 min\, silent\n\nhttps://nwfilm
+ forum.org/films/dog-star-man/\n\nEstimated start: 19:20
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
@@ -1066,10 +1086,10 @@ LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Singles (1992)
-DTSTART;TZID=America/Los_Angeles:20270126T190000
-DTEND;TZID=America/Los_Angeles:20270126T210000
-DTSTAMP:20270127T030000Z
-UID:singles-2027-01-26-19:00:00-08:00
+DTSTART;TZID=America/Los_Angeles:20270126T183000
+DTEND;TZID=America/Los_Angeles:20270126T203000
+DTSTAMP:20270127T023000Z
+UID:singles-2027-01-26-18:30:00-08:00
 DESCRIPTION:Set amidst the burgeoning Seattle alternative music scene of t
  he early Nineties\, Singles follows a group of twentysomethings as they tr
  y to find love and try to come to terms with their passage into adulthood.
@@ -1088,7 +1108,7 @@ DESCRIPTION:Set amidst the burgeoning Seattle alternative music scene of t
  am’s Eddie Vedder\, Jeff Ament\, and Stone Gossard\, who play Dillon’s
   backing band\, Citizen Dick.\n\nCameron Crowe\, United States\, 1992\, 99
   min\, in English\n\nhttps://nwfilmforum.org/films/singles/\n\nEstimated s
- tart: 19:20
+ tart: 18:50
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
@@ -1434,6 +1454,27 @@ DESCRIPTION:In modern-day Tokyo\, three homeless people’s lives are chan
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Truth To Fiction: Mineshaft: The Cruising Murders
+DTSTART;TZID=America/Los_Angeles:20270204T190000
+DTEND;TZID=America/Los_Angeles:20270204T204500
+DTSTAMP:20270205T030000Z
+UID:truth-to-fiction-mineshaft-the-cruising-murders-2027-02-04-19:00:00-08
+ :00
+DESCRIPTION:Mineshaft: The Cruising Murders peels back the layers of contr
+ oversy surrounding the making of the 1980 thriller Cruising. Directed by W
+ illiam Friedkin\, Cruising triggered fierce protests from the LGBTQ+ commu
+ nity for its portrayal of a serial killer targeting gay men in New York’
+ s leather bars. Friedkin drew inspiration from the brutal murder of Variet
+ y reporter Addison Verrill\, blurring the boundaries between cinematic fic
+ tion and real-life tragedy.\n\nEmmy®-winning director Jeffrey Schwarz (Vi
+ to\, I Am Divine\, Tab Hunter Confidential) brings his signature storytell
+ ing flair to this gripping chapter of queer history where true crime\, mov
+ iemaking\, and LGBTQ+ resistance collide.\n\nJeffrey Schwarz\, United Stat
+ es\, 2026\, 85 min\, in English\n\nhttps://nwfilmforum.org/films/truth-to-
+ fiction-mineshaft-the-cruising-murders/\n\nEstimated start: 19:20
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Truth To Fiction: Seeds
 DTSTART;TZID=America/Los_Angeles:20270107T190000
 DTEND;TZID=America/Los_Angeles:20270107T212500
@@ -1506,37 +1547,6 @@ DESCRIPTION:A disturbingly prescient ecofeminist parable and a brain-wave-
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:WTO/99
-DTSTART;TZID=America/Los_Angeles:20261201T190000
-DTEND;TZID=America/Los_Angeles:20261201T210000
-DTSTAMP:20261202T030000Z
-UID:wto-99-2026-12-01-19:00:00-08:00
-DESCRIPTION:From November 30th to December 3rd 1999\, tens of thousands of
-  people occupied the streets of downtown Seattle to make known their conce
- rns about the existence of the World Trade Organization and its impacts on
-  the environment\, human rights\, and labor in the largest protests agains
- t economic globalization the US has ever seen.\n\nThe protests brought tog
- ether people from divergent sections of society—anarchists\, environment
- alists\, labor unions\, consumer protection advocates\, pro-democracy grou
- ps\, and even religious organizations. \n\nThese protestors gathered in di
- rect action hoping to dissuade world leadership from continued support of 
- the WTO and strived to focus the public’s attention to the kind of futur
- e the WTO would bring forth.\n\nBuilding from a thousand-hour archive\, wh
- ich includes more than 400 hours of never-before-seen footage\, WTO’99 r
- eanimates the ideological conflicts that drew thousands to the streets of 
- Seattle in hopes for a better future. The film is an immersive visual arti
- fact of a week that brought 40\,000 people together to warn of environment
- al collapse\, the vanishing middle class\, and what the full inclusion of 
- China in the World Trade Organization would mean for our collective future
- . The protesters—seen as a rabble-rousing nuisance at the time\, yet app
- earing prophetic today—were met with extreme violence by a militarized p
- olice force\, an all-too-fitting way to usher in a new century\; one that 
- is now defined by US failure to address climate change and increasing stat
- e aggression. \n\nIan Bell\, 2025\, United States\, 100 min\, in English\n
- \nhttps://nwfilmforum.org/films/wto-99/\n\nEstimated start: 19:20
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Wallace & Gromit: The Classic Shorts (4K Restorations!)
 DTSTART;TZID=America/Los_Angeles:20270109T160000
 DTEND;TZID=America/Los_Angeles:20270109T174500
@@ -1549,16 +1559,16 @@ DESCRIPTION:Back on the big screen for the first time in ages! Aardman Ani
  eetly absurd Oscar-winning shorts by visionary animator Nick Park. Full of
   stunning filmmaking and design\, clever writing and deep emotional beats
  \, this timeless program of claymation is for the kid in us all.\n\nA GRAN
- D DAY OUT (1989\, 25 mins.)\nTalented but unlucky inventor Wallace travels
-  with his loyal sidekick on a cheese-seeking moon quest.\n\nTHE WRONG TROU
- SERS (1993\, 30 mins.)\nWallace’s latest invention – a pair of “Tech
- no Trousers” – leads to danger from penguin supervillain Feathers McGr
- aw.\n\nA CLOSE SHAVE (1995\, 30 mins.)\nWallace has a new invention – a 
- Knit-O-Matic machine – and adventure looms as sheep are being rustled an
- d poor Gromit is framed. Keep your eyes peeled for Shaun the Sheep in his 
- big-screen debut!\n\nNick Park\, United Kingdom\, 1989-1995\, 85 min\, in 
- English\n\nhttps://nwfilmforum.org/films/wallace-gromit-the-classic-shorts
- -4k-restorations/\n\nEstimated start: 16:20
+ D DAY OUT (1989\, 25 mins.) Talented but unlucky inventor Wallace travels 
+ with his loyal sidekick on a cheese-seeking moon quest.\n\nTHE WRONG TROUS
+ ERS (1993\, 30 mins.) Wallace’s latest invention – a pair of “Techno
+  Trousers” – leads to danger from penguin supervillain Feathers McGraw
+ .\n\nA CLOSE SHAVE (1995\, 30 mins.) Wallace has a new invention – a Kni
+ t-O-Matic machine – and adventure looms as sheep are being rustled and p
+ oor Gromit is framed. Keep your eyes peeled for Shaun the Sheep in his big
+ -screen debut!\n\nNick Park\, United Kingdom\, 1989-1995\, 85 min\, in Eng
+ lish\n\nhttps://nwfilmforum.org/films/wallace-gromit-the-classic-shorts-4k
+ -restorations/\n\nEstimated start: 16:20
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
