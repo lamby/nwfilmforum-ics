@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 Northwest Film Forum
 X-WR-CALNAME:🎬 Northwest Film Forum
-LAST-MODIFIED:20261202T151143Z
+LAST-MODIFIED:20261204T151830Z
 BEGIN:VEVENT
 SUMMARY:2026 Sundance Film Festival Short Film Tour
 DTSTART;TZID=America/Los_Angeles:20270104T190000
@@ -134,28 +134,6 @@ DESCRIPTION:The 2026 Sundance Film Festival Short Film Tour provides a cur
  ng titles. This 99-minute program offers a mix of stories that highlight b
  old perspectives and next-gen storytellers.\n\nhttps://nwfilmforum.org/fil
  ms/2026-sundance-film-festival-short-film-tour/\n\nEstimated start: 19:20
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:2026 Sundance Film Festival Short Film Tour
-DTSTART;TZID=America/Los_Angeles:20270109T163000
-DTEND;TZID=America/Los_Angeles:20270109T183000
-DTSTAMP:20270110T003000Z
-UID:2026-sundance-film-festival-short-film-tour-2027-01-09-16:30:00-08:00
-DESCRIPTION:The 2026 Sundance Film Festival Short Film Tour provides a cur
- ated glimpse into the Festival’s selections\, highlighting the depth of 
- narrative possibilities explored in the short film format. For those who c
- ouldn’t attend the 2026 Sundance Film Festival — held in person in Par
- k City and Salt Lake City\, Utah\, from January 22 to February 1\, as well
-  as online — this tour invites audiences across the world to experience 
- a collection of resonant\, provocative\, tender\, and human-centered ficti
- on\, nonfiction\, and animated shorts that showcase truly dynamic independ
- ent storytelling.\n\nThe 2026 Sundance Film Festival Short Film Tour\, pre
- sented by Ketel One Vodka\, is a curated collection of six standout short 
- films from this year’s Festival\, including three Festival Award–winni
- ng titles. This 99-minute program offers a mix of stories that highlight b
- old perspectives and next-gen storytellers.\n\nhttps://nwfilmforum.org/fil
- ms/2026-sundance-film-festival-short-film-tour/\n\nEstimated start: 16:50
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
@@ -1063,28 +1041,6 @@ DESCRIPTION:Special introduction by Timothy Hall of The People’s Critic
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Seattle LGBTQ+ Center Presents: We Were Here (2011)
-DTSTART;TZID=America/Los_Angeles:20261202T190000
-DTEND;TZID=America/Los_Angeles:20261202T205000
-DTSTAMP:20261203T030000Z
-UID:seattle-lgbtq-center-presents-we-were-here-2026-12-02-19:00:00-08:00
-DESCRIPTION:We Were Here is the first documentary to take a deep and refle
- ctive look back at the arrival and impact of AIDS in San Francisco. It exp
- lores how the City’s inhabitants were affected by\, and how they respond
- ed to\, that calamitous epidemic.\n\nThough a San Francisco-based story\, 
- We Were Here extends beyond San Francisco and beyond AIDS itself. It speak
- s to our capacity as individuals to rise to the occasion\, and to the incr
- edible power of a community coming together with love\, compassion\, and d
- etermination.\n\nFilmmakers David Weissman and Bill Weber co-directed the 
- 2001 documentary\, The Cockettes\, chronicling San Francisco’s legendary
-  theater troupe of hippies and drag queens\, 1969 – 1972. We Were Here r
- evisits San Francisco a decade later\, as its flourishing gay community is
-  hit with an unimaginable disaster.\n\nDavid Weissman\, United States\, 20
- 11\, 90 min\, in English\n\nhttps://nwfilmforum.org/films/seattle-lgbtq-ce
- nter-presents-we-were-here/\n\nEstimated start: 19:20
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Singles (1992)
 DTSTART;TZID=America/Los_Angeles:20270126T183000
 DTEND;TZID=America/Los_Angeles:20270126T203000
@@ -1504,29 +1460,6 @@ DESCRIPTION:Interweaving the stories of three Black generational farmers t
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Truth To Fiction: The Store (1983)
-DTSTART;TZID=America/Los_Angeles:20261203T190000
-DTEND;TZID=America/Los_Angeles:20261203T212000
-DTSTAMP:20261204T030000Z
-UID:truth-to-fiction-the-store-2026-12-03-19:00:00-08:00
-DESCRIPTION:THE STORE is a film about the main Neiman-Marcus store and cor
- porate headquarters in Dallas. The sequences in the film include the selec
- tion\, presentation\, marketing\, pricing\, advertising and selling of a v
- ast array of consumer products including designer clothes and furs\, jewel
- ry\, perfumes\, shoes\, electronic products\, sportswear\, china and porce
- lain and many other goods. The internal management and organizational aspe
- cts of a large corporation are shown\, i.e.\, sales meetings\, development
-  of marketing and advertising strategies\, training\, personnel practices 
- and sales techniques.\n\n“…witnessing how an establishment deftly cate
- rs to such appetites makes for an engrossing spectacle… Only Wiseman see
- ms able to consistently capture those tiny\, illuminating surprises that s
- tay with us long after he’s through with us.” –Harry F. Waters\, New
- sweek\n\nFrederick Wiseman\, United States\, 1983\, 118 min\, in English\n
- \nhttps://nwfilmforum.org/films/truth-to-fiction-the-store/\n\nEstimated s
- tart: 19:20
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:WTF with STUFF - Fresh Kill (1994)
 DTSTART;TZID=America/Los_Angeles:20270120T190000
 DTEND;TZID=America/Los_Angeles:20270120T204000
@@ -1559,16 +1492,16 @@ DESCRIPTION:Back on the big screen for the first time in ages! Aardman Ani
  eetly absurd Oscar-winning shorts by visionary animator Nick Park. Full of
   stunning filmmaking and design\, clever writing and deep emotional beats
  \, this timeless program of claymation is for the kid in us all.\n\nA GRAN
- D DAY OUT (1989\, 25 mins.) Talented but unlucky inventor Wallace travels 
- with his loyal sidekick on a cheese-seeking moon quest.\n\nTHE WRONG TROUS
- ERS (1993\, 30 mins.) Wallace’s latest invention – a pair of “Techno
-  Trousers” – leads to danger from penguin supervillain Feathers McGraw
- .\n\nA CLOSE SHAVE (1995\, 30 mins.) Wallace has a new invention – a Kni
- t-O-Matic machine – and adventure looms as sheep are being rustled and p
- oor Gromit is framed. Keep your eyes peeled for Shaun the Sheep in his big
- -screen debut!\n\nNick Park\, United Kingdom\, 1989-1995\, 85 min\, in Eng
- lish\n\nhttps://nwfilmforum.org/films/wallace-gromit-the-classic-shorts-4k
- -restorations/\n\nEstimated start: 16:20
+ D DAY OUT (1989\, 25 mins.)\nTalented but unlucky inventor Wallace travels
+  with his loyal sidekick on a cheese-seeking moon quest.\n\nTHE WRONG TROU
+ SERS (1993\, 30 mins.)\nWallace’s latest invention – a pair of “Tech
+ no Trousers” – leads to danger from penguin supervillain Feathers McGr
+ aw.\n\nA CLOSE SHAVE (1995\, 30 mins.)\nWallace has a new invention – a 
+ Knit-O-Matic machine – and adventure looms as sheep are being rustled an
+ d poor Gromit is framed. Keep your eyes peeled for Shaun the Sheep in his 
+ big-screen debut!\n\nNick Park\, United Kingdom\, 1989-1995\, 85 min\, in 
+ English\n\nhttps://nwfilmforum.org/films/wallace-gromit-the-classic-shorts
+ -4k-restorations/\n\nEstimated start: 16:20
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
@@ -1620,38 +1553,6 @@ DESCRIPTION:Struggling artist Sonny Malone (Michael Beck) is trapped in a
  d Danny McGuire (Gene Kelly) to build a roller-skating disco.\n\nRobert Gr
  eenwald\, United States\, 1980\, 96 min\, in English\n\nhttps://nwfilmforu
  m.org/films/xanadu/\n\nEstimated start: 15:50
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Zero Patience (1993)
-DTSTART;TZID=America/Los_Angeles:20261202T193000
-DTEND;TZID=America/Los_Angeles:20261202T213000
-DTSTAMP:20261203T033000Z
-UID:zero-patience-2026-12-02-19:30:00-08:00
-DESCRIPTION:To commemorate World AIDS Day 2026\, Northwest Film Forum is e
- xcited to present John Greyson’s movie musical Zero Patience. Unconventi
- onal (and fun!) in form and incredibly imaginative in its premise\, Zero P
- atience is a film that confronts historical bigotry and damaging myths tha
- t surround the mysterious (and patently fictional) “Patient Zero” whil
- e also remaining campy\, educational\, and ambitious.\n\nJohn Greyson\, Un
- ited States\, 1993\, 97 min\, in English\n\nhttps://nwfilmforum.org/films/
- zero-patience/\n\nEstimated start: 19:50
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Zero Patience (1993)
-DTSTART;TZID=America/Los_Angeles:20261203T193000
-DTEND;TZID=America/Los_Angeles:20261203T213000
-DTSTAMP:20261204T033000Z
-UID:zero-patience-2026-12-03-19:30:00-08:00
-DESCRIPTION:To commemorate World AIDS Day 2026\, Northwest Film Forum is e
- xcited to present John Greyson’s movie musical Zero Patience. Unconventi
- onal (and fun!) in form and incredibly imaginative in its premise\, Zero P
- atience is a film that confronts historical bigotry and damaging myths tha
- t surround the mysterious (and patently fictional) “Patient Zero” whil
- e also remaining campy\, educational\, and ambitious.\n\nJohn Greyson\, Un
- ited States\, 1993\, 97 min\, in English\n\nhttps://nwfilmforum.org/films/
- zero-patience/\n\nEstimated start: 19:50
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
