@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 Northwest Film Forum
 X-WR-CALNAME:🎬 Northwest Film Forum
-LAST-MODIFIED:20261204T151830Z
+LAST-MODIFIED:20261205T165602Z
 BEGIN:VEVENT
 SUMMARY:2026 Sundance Film Festival Short Film Tour
 DTSTART;TZID=America/Los_Angeles:20270104T190000
@@ -873,6 +873,91 @@ DESCRIPTION:Castration Movie is a multi-part postmodern epic by visionary
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Cruising (1980)
+DTSTART;TZID=America/Los_Angeles:20270205T191500
+DTEND;TZID=America/Los_Angeles:20270205T212000
+DTSTAMP:20270206T031500Z
+UID:cruising-2-2027-02-05-19:15:00-08:00
+DESCRIPTION:In William Friedkin’s controversial look at the dark and sed
+ uctive underbelly of New York City’s gay subcultures\, a rookie undercov
+ er police officer (Al Pacino) attempts to solve the murders of several gay
+  men killed at the hands of a serial killer by embedding himself in the le
+ ather scene itself. Protested on release but beloved by many to this day\,
+  Cruising remains a complicated but unfettered document of a subculture at
+  its height\, in all of its sleek and dirty glory.\n\nWilliam Friedkin\, U
+ nited States\, 1980\, 102 min\, in English\n\nhttps://nwfilmforum.org/film
+ s/cruising-2/\n\nEstimated start: 19:35
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cruising (1980)
+DTSTART;TZID=America/Los_Angeles:20270206T161500
+DTEND;TZID=America/Los_Angeles:20270206T182000
+DTSTAMP:20270207T001500Z
+UID:cruising-2-2027-02-06-16:15:00-08:00
+DESCRIPTION:In William Friedkin’s controversial look at the dark and sed
+ uctive underbelly of New York City’s gay subcultures\, a rookie undercov
+ er police officer (Al Pacino) attempts to solve the murders of several gay
+  men killed at the hands of a serial killer by embedding himself in the le
+ ather scene itself. Protested on release but beloved by many to this day\,
+  Cruising remains a complicated but unfettered document of a subculture at
+  its height\, in all of its sleek and dirty glory.\n\nWilliam Friedkin\, U
+ nited States\, 1980\, 102 min\, in English\n\nhttps://nwfilmforum.org/film
+ s/cruising-2/\n\nEstimated start: 16:35
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cruising (1980)
+DTSTART;TZID=America/Los_Angeles:20270206T191500
+DTEND;TZID=America/Los_Angeles:20270206T212000
+DTSTAMP:20270207T031500Z
+UID:cruising-2-2027-02-06-19:15:00-08:00
+DESCRIPTION:In William Friedkin’s controversial look at the dark and sed
+ uctive underbelly of New York City’s gay subcultures\, a rookie undercov
+ er police officer (Al Pacino) attempts to solve the murders of several gay
+  men killed at the hands of a serial killer by embedding himself in the le
+ ather scene itself. Protested on release but beloved by many to this day\,
+  Cruising remains a complicated but unfettered document of a subculture at
+  its height\, in all of its sleek and dirty glory.\n\nWilliam Friedkin\, U
+ nited States\, 1980\, 102 min\, in English\n\nhttps://nwfilmforum.org/film
+ s/cruising-2/\n\nEstimated start: 19:35
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cruising (1980)
+DTSTART;TZID=America/Los_Angeles:20270207T161500
+DTEND;TZID=America/Los_Angeles:20270207T182000
+DTSTAMP:20270208T001500Z
+UID:cruising-2-2027-02-07-16:15:00-08:00
+DESCRIPTION:In William Friedkin’s controversial look at the dark and sed
+ uctive underbelly of New York City’s gay subcultures\, a rookie undercov
+ er police officer (Al Pacino) attempts to solve the murders of several gay
+  men killed at the hands of a serial killer by embedding himself in the le
+ ather scene itself. Protested on release but beloved by many to this day\,
+  Cruising remains a complicated but unfettered document of a subculture at
+  its height\, in all of its sleek and dirty glory.\n\nWilliam Friedkin\, U
+ nited States\, 1980\, 102 min\, in English\n\nhttps://nwfilmforum.org/film
+ s/cruising-2/\n\nEstimated start: 16:35
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Cruising (1980)
+DTSTART;TZID=America/Los_Angeles:20270207T191500
+DTEND;TZID=America/Los_Angeles:20270207T212000
+DTSTAMP:20270208T031500Z
+UID:cruising-2-2027-02-07-19:15:00-08:00
+DESCRIPTION:In William Friedkin’s controversial look at the dark and sed
+ uctive underbelly of New York City’s gay subcultures\, a rookie undercov
+ er police officer (Al Pacino) attempts to solve the murders of several gay
+  men killed at the hands of a serial killer by embedding himself in the le
+ ather scene itself. Protested on release but beloved by many to this day\,
+  Cruising remains a complicated but unfettered document of a subculture at
+  its height\, in all of its sleek and dirty glory.\n\nWilliam Friedkin\, U
+ nited States\, 1980\, 102 min\, in English\n\nhttps://nwfilmforum.org/film
+ s/cruising-2/\n\nEstimated start: 19:35
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Dog Star Man (1964)
 DTSTART;TZID=America/Los_Angeles:20270111T190000
 DTEND;TZID=America/Los_Angeles:20270111T203500
@@ -882,12 +967,12 @@ DESCRIPTION:“In DOG STAR MAN the film itself becomes a dance of editing
  and moves as the best silent actors do with their physical movements with 
  arm\, leg\, to tongue and face …. The film breathes and is an organic an
  d surging thing … it is a colossal lyrical adventure-dance of image in e
- very variation of color.”  – Michael McClure\, Artforum\n\nStan Brakha
- ge’s landmark anthology film Dog Star Man is nothing short of a masterpi
- ece. Depicting\, in part\, the journey of a woodsman to chop down a tree i
- n the snow with his canine companion\, Dog Star Man manages to transcend t
- he everyday and become a cosmological experience that had not been put to 
- film up to that point.\n\nImages sourced from By Brakhage: An Anthology\n
+ very variation of color.” \n– Michael McClure\, Artforum\n\nStan Brakh
+ age’s landmark anthology film Dog Star Man is nothing short of a masterp
+ iece. Depicting\, in part\, the journey of a woodsman to chop down a tree 
+ in the snow with his canine companion\, Dog Star Man manages to transcend 
+ the everyday and become a cosmological experience that had not been put to
+  film up to that point.\n\nImages sourced from By Brakhage: An Anthology\n
  \nStan Brakhage\, United States\, 1964\, 75 min\, silent\n\nhttps://nwfilm
  forum.org/films/dog-star-man/\n\nEstimated start: 19:20
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
