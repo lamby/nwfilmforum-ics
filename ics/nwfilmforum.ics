@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 Northwest Film Forum
 X-WR-CALNAME:🎬 Northwest Film Forum
-LAST-MODIFIED:20261205T165602Z
+LAST-MODIFIED:20261207T141949Z
 BEGIN:VEVENT
 SUMMARY:2026 Sundance Film Festival Short Film Tour
 DTSTART;TZID=America/Los_Angeles:20270104T190000
@@ -845,20 +845,6 @@ DESCRIPTION:We know the classic hit (“hits” if you’re really in the
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Carol (2015)
-DTSTART;TZID=America/Los_Angeles:20261205T190000
-DTEND;TZID=America/Los_Angeles:20261205T212000
-DTSTAMP:20261206T030000Z
-UID:carol-2026-12-05-19:00:00-08:00
-DESCRIPTION:In this achingly beautiful drama\, a female department-store e
- mployee in 1950s New York falls for a woman stuck in a loveless marriage. 
- Unfortunately\, the latter’s husband threatens to take their child if th
- e relationship between the two women continues.\n\nTodd Haynes\, 2015\, Un
- ited States\, 118 min\, in English\n\nhttps://nwfilmforum.org/films/carol/
- \n\nEstimated start: 19:20
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Castration Movie ⅗ Year of the Hyaena
 DTSTART;TZID=America/Los_Angeles:20261212T150000
 DTEND;TZID=America/Los_Angeles:20261212T203500
@@ -1411,57 +1397,6 @@ LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Tokyo Godfathers (2003)
-DTSTART;TZID=America/Los_Angeles:20261205T163000
-DTEND;TZID=America/Los_Angeles:20261205T182500
-DTSTAMP:20261206T003000Z
-UID:tokyo-godfathers-2026-12-05-16:30:00-08:00
-DESCRIPTION:In modern-day Tokyo\, three homeless people’s lives are chan
- ged forever when they discover a baby girl at a garbage dump on Christmas 
- Eve. As the New Year fast approaches\, these three forgotten members of so
- ciety band together to solve the mystery of the abandoned child and the fa
- te of her parents. Along the way\, encounters with seemingly unrelated eve
- nts and people force them to confront their own haunted pasts\, as they le
- arn to face their future\, together.\n\nSatoshi Kon\, Japan\, 2003\, 92 mi
- n\, in Japanese with English subtitles\n\nhttps://nwfilmforum.org/films/to
- kyo-godfathers/\n\nEstimated start: 16:50
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tokyo Godfathers (2003)
-DTSTART;TZID=America/Los_Angeles:20261206T160000
-DTEND;TZID=America/Los_Angeles:20261206T175500
-DTSTAMP:20261207T000000Z
-UID:tokyo-godfathers-2026-12-06-16:00:00-08:00
-DESCRIPTION:In modern-day Tokyo\, three homeless people’s lives are chan
- ged forever when they discover a baby girl at a garbage dump on Christmas 
- Eve. As the New Year fast approaches\, these three forgotten members of so
- ciety band together to solve the mystery of the abandoned child and the fa
- te of her parents. Along the way\, encounters with seemingly unrelated eve
- nts and people force them to confront their own haunted pasts\, as they le
- arn to face their future\, together.\n\nSatoshi Kon\, Japan\, 2003\, 92 mi
- n\, in Japanese with English subtitles\n\nhttps://nwfilmforum.org/films/to
- kyo-godfathers/\n\nEstimated start: 16:20
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tokyo Godfathers (2003)
-DTSTART;TZID=America/Los_Angeles:20261206T190000
-DTEND;TZID=America/Los_Angeles:20261206T205500
-DTSTAMP:20261207T030000Z
-UID:tokyo-godfathers-2026-12-06-19:00:00-08:00
-DESCRIPTION:In modern-day Tokyo\, three homeless people’s lives are chan
- ged forever when they discover a baby girl at a garbage dump on Christmas 
- Eve. As the New Year fast approaches\, these three forgotten members of so
- ciety band together to solve the mystery of the abandoned child and the fa
- te of her parents. Along the way\, encounters with seemingly unrelated eve
- nts and people force them to confront their own haunted pasts\, as they le
- arn to face their future\, together.\n\nSatoshi Kon\, Japan\, 2003\, 92 mi
- n\, in Japanese with English subtitles\n\nhttps://nwfilmforum.org/films/to
- kyo-godfathers/\n\nEstimated start: 19:20
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tokyo Godfathers (2003)
 DTSTART;TZID=America/Los_Angeles:20261207T193000
 DTEND;TZID=America/Los_Angeles:20261207T212500
 DTSTAMP:20261208T033000Z
@@ -1638,70 +1573,6 @@ DESCRIPTION:Struggling artist Sonny Malone (Michael Beck) is trapped in a
  d Danny McGuire (Gene Kelly) to build a roller-skating disco.\n\nRobert Gr
  eenwald\, United States\, 1980\, 96 min\, in English\n\nhttps://nwfilmforu
  m.org/films/xanadu/\n\nEstimated start: 15:50
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Zero Patience (1993)
-DTSTART;TZID=America/Los_Angeles:20261205T160000
-DTEND;TZID=America/Los_Angeles:20261205T180000
-DTSTAMP:20261206T000000Z
-UID:zero-patience-2026-12-05-16:00:00-08:00
-DESCRIPTION:To commemorate World AIDS Day 2026\, Northwest Film Forum is e
- xcited to present John Greyson’s movie musical Zero Patience. Unconventi
- onal (and fun!) in form and incredibly imaginative in its premise\, Zero P
- atience is a film that confronts historical bigotry and damaging myths tha
- t surround the mysterious (and patently fictional) “Patient Zero” whil
- e also remaining campy\, educational\, and ambitious.\n\nJohn Greyson\, Un
- ited States\, 1993\, 97 min\, in English\n\nhttps://nwfilmforum.org/films/
- zero-patience/\n\nEstimated start: 16:20
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Zero Patience (1993)
-DTSTART;TZID=America/Los_Angeles:20261205T193000
-DTEND;TZID=America/Los_Angeles:20261205T213000
-DTSTAMP:20261206T033000Z
-UID:zero-patience-2026-12-05-19:30:00-08:00
-DESCRIPTION:To commemorate World AIDS Day 2026\, Northwest Film Forum is e
- xcited to present John Greyson’s movie musical Zero Patience. Unconventi
- onal (and fun!) in form and incredibly imaginative in its premise\, Zero P
- atience is a film that confronts historical bigotry and damaging myths tha
- t surround the mysterious (and patently fictional) “Patient Zero” whil
- e also remaining campy\, educational\, and ambitious.\n\nJohn Greyson\, Un
- ited States\, 1993\, 97 min\, in English\n\nhttps://nwfilmforum.org/films/
- zero-patience/\n\nEstimated start: 19:50
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Zero Patience (1993)
-DTSTART;TZID=America/Los_Angeles:20261206T163000
-DTEND;TZID=America/Los_Angeles:20261206T183000
-DTSTAMP:20261207T003000Z
-UID:zero-patience-2026-12-06-16:30:00-08:00
-DESCRIPTION:To commemorate World AIDS Day 2026\, Northwest Film Forum is e
- xcited to present John Greyson’s movie musical Zero Patience. Unconventi
- onal (and fun!) in form and incredibly imaginative in its premise\, Zero P
- atience is a film that confronts historical bigotry and damaging myths tha
- t surround the mysterious (and patently fictional) “Patient Zero” whil
- e also remaining campy\, educational\, and ambitious.\n\nJohn Greyson\, Un
- ited States\, 1993\, 97 min\, in English\n\nhttps://nwfilmforum.org/films/
- zero-patience/\n\nEstimated start: 16:50
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Zero Patience (1993)
-DTSTART;TZID=America/Los_Angeles:20261206T193000
-DTEND;TZID=America/Los_Angeles:20261206T213000
-DTSTAMP:20261207T033000Z
-UID:zero-patience-2026-12-06-19:30:00-08:00
-DESCRIPTION:To commemorate World AIDS Day 2026\, Northwest Film Forum is e
- xcited to present John Greyson’s movie musical Zero Patience. Unconventi
- onal (and fun!) in form and incredibly imaginative in its premise\, Zero P
- atience is a film that confronts historical bigotry and damaging myths tha
- t surround the mysterious (and patently fictional) “Patient Zero” whil
- e also remaining campy\, educational\, and ambitious.\n\nJohn Greyson\, Un
- ited States\, 1993\, 97 min\, in English\n\nhttps://nwfilmforum.org/films/
- zero-patience/\n\nEstimated start: 19:50
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 END:VCALENDAR
