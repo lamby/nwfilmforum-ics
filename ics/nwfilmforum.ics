@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 Northwest Film Forum
 X-WR-CALNAME:🎬 Northwest Film Forum
-LAST-MODIFIED:20261207T141949Z
+LAST-MODIFIED:20261208T172136Z
 BEGIN:VEVENT
 SUMMARY:2026 Sundance Film Festival Short Film Tour
 DTSTART;TZID=America/Los_Angeles:20270104T190000
@@ -1140,25 +1140,6 @@ LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:The Apple (1980)
-DTSTART;TZID=America/Los_Angeles:20261207T190000
-DTEND;TZID=America/Los_Angeles:20261207T210000
-DTSTAMP:20261208T030000Z
-UID:the-apple-2026-12-07-19:00:00-08:00
-DESCRIPTION:Have you always wished that Adam and Eve had their chance to s
- hine on America’s Got Talent? The Apple is just the movie for you! Follo
- wing the trials and tribulations of siblings Bibi and Alphie as they navig
- ate the deeply corrupt music industry in the distant future of 1994\, The 
- Apple is a fable that warns us all of the dangers that await when we unque
- stionably put stickers on our heads. Featuring sets\, costumes\, and produ
- ctions that far surpass any other aspect of this film\, The Apple is a mus
- ical that proves anyone can make a movie\, especially if they can blow eno
- ugh money on everything to make it pretty.\n\nMenahem Golan\, United State
- s & Germany\, 1980\, 97 min\, in English\n\nhttps://nwfilmforum.org/films/
- the-apple/\n\nEstimated start: 19:20
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Apple (1980)
 DTSTART;TZID=America/Los_Angeles:20261212T193000
 DTEND;TZID=America/Los_Angeles:20261212T213000
 DTSTAMP:20261213T033000Z
@@ -1393,23 +1374,6 @@ DESCRIPTION:The Day She Returns follows actress Bae Jeongsu (Song Sunmi)\,
  ions\, and a gently unfolding sense of time.\n\nHong Sang-soo\, South Kore
  a\, 2026\, 84 min\, in Korean with English subtitles\n\nhttps://nwfilmforu
  m.org/films/the-day-she-returns/\n\nEstimated start: 19:50
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Tokyo Godfathers (2003)
-DTSTART;TZID=America/Los_Angeles:20261207T193000
-DTEND;TZID=America/Los_Angeles:20261207T212500
-DTSTAMP:20261208T033000Z
-UID:tokyo-godfathers-2026-12-07-19:30:00-08:00
-DESCRIPTION:In modern-day Tokyo\, three homeless people’s lives are chan
- ged forever when they discover a baby girl at a garbage dump on Christmas 
- Eve. As the New Year fast approaches\, these three forgotten members of so
- ciety band together to solve the mystery of the abandoned child and the fa
- te of her parents. Along the way\, encounters with seemingly unrelated eve
- nts and people force them to confront their own haunted pasts\, as they le
- arn to face their future\, together.\n\nSatoshi Kon\, Japan\, 2003\, 92 mi
- n\, in Japanese with English subtitles\n\nhttps://nwfilmforum.org/films/to
- kyo-godfathers/\n\nEstimated start: 19:50
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
