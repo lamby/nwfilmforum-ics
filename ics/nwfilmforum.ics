@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 Northwest Film Forum
 X-WR-CALNAME:🎬 Northwest Film Forum
-LAST-MODIFIED:20261208T172136Z
+LAST-MODIFIED:20261210T161743Z
 BEGIN:VEVENT
 SUMMARY:2026 Sundance Film Festival Short Film Tour
 DTSTART;TZID=America/Los_Angeles:20270104T190000
@@ -134,6 +134,28 @@ DESCRIPTION:The 2026 Sundance Film Festival Short Film Tour provides a cur
  ng titles. This 99-minute program offers a mix of stories that highlight b
  old perspectives and next-gen storytellers.\n\nhttps://nwfilmforum.org/fil
  ms/2026-sundance-film-festival-short-film-tour/\n\nEstimated start: 19:20
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:2026 Sundance Film Festival Short Film Tour
+DTSTART;TZID=America/Los_Angeles:20270109T163000
+DTEND;TZID=America/Los_Angeles:20270109T183000
+DTSTAMP:20270110T003000Z
+UID:2026-sundance-film-festival-short-film-tour-2027-01-09-16:30:00-08:00
+DESCRIPTION:The 2026 Sundance Film Festival Short Film Tour provides a cur
+ ated glimpse into the Festival’s selections\, highlighting the depth of 
+ narrative possibilities explored in the short film format. For those who c
+ ouldn’t attend the 2026 Sundance Film Festival — held in person in Par
+ k City and Salt Lake City\, Utah\, from January 22 to February 1\, as well
+  as online — this tour invites audiences across the world to experience 
+ a collection of resonant\, provocative\, tender\, and human-centered ficti
+ on\, nonfiction\, and animated shorts that showcase truly dynamic independ
+ ent storytelling.\n\nThe 2026 Sundance Film Festival Short Film Tour\, pre
+ sented by Ketel One Vodka\, is a curated collection of six standout short 
+ films from this year’s Festival\, including three Festival Award–winni
+ ng titles. This 99-minute program offers a mix of stories that highlight b
+ old perspectives and next-gen storytellers.\n\nhttps://nwfilmforum.org/fil
+ ms/2026-sundance-film-festival-short-film-tour/\n\nEstimated start: 16:50
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
@@ -792,24 +814,6 @@ LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
 SUMMARY:Can't Stop The Music (1980)
-DTSTART;TZID=America/Los_Angeles:20261209T183000
-DTEND;TZID=America/Los_Angeles:20261209T205500
-DTSTAMP:20261210T023000Z
-UID:cant-stop-the-music-2026-12-09-18:30:00-08:00
-DESCRIPTION:We know the classic hit (“hits” if you’re really in the 
- know)\, but do we know how The Village People actually became the icons th
- ey’re known to be? In Nancy Walker’s very loose biopic\, we see the gr
- adual and fantastic transformation of a dream into a well-dressed (and hig
- h energy) reality. Can’t Stop The Music\, while filled to the brim with 
- nonsense that only the American 80s could produce\, is a landmark of Ameri
- can pop music cinema\, celebrating macho men\, milkshakes\, and fearless f
- ashion.\n\nNancy Walker\, United States\, 1980\, 124 min\, in English\n\nh
- ttps://nwfilmforum.org/films/cant-stop-the-music/\n\nEstimated start: 18:5
- 0
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Can't Stop The Music (1980)
 DTSTART;TZID=America/Los_Angeles:20261210T190000
 DTEND;TZID=America/Los_Angeles:20261210T212500
 DTSTAMP:20261211T030000Z
@@ -953,14 +957,56 @@ DESCRIPTION:“In DOG STAR MAN the film itself becomes a dance of editing
  and moves as the best silent actors do with their physical movements with 
  arm\, leg\, to tongue and face …. The film breathes and is an organic an
  d surging thing … it is a colossal lyrical adventure-dance of image in e
- very variation of color.” \n– Michael McClure\, Artforum\n\nStan Brakh
- age’s landmark anthology film Dog Star Man is nothing short of a masterp
- iece. Depicting\, in part\, the journey of a woodsman to chop down a tree 
- in the snow with his canine companion\, Dog Star Man manages to transcend 
- the everyday and become a cosmological experience that had not been put to
-  film up to that point.\n\nImages sourced from By Brakhage: An Anthology\n
+ very variation of color.”  – Michael McClure\, Artforum\n\nStan Brakha
+ ge’s landmark anthology film Dog Star Man is nothing short of a masterpi
+ ece. Depicting\, in part\, the journey of a woodsman to chop down a tree i
+ n the snow with his canine companion\, Dog Star Man manages to transcend t
+ he everyday and become a cosmological experience that had not been put to 
+ film up to that point.\n\nImages sourced from By Brakhage: An Anthology\n
  \nStan Brakhage\, United States\, 1964\, 75 min\, silent\n\nhttps://nwfilm
  forum.org/films/dog-star-man/\n\nEstimated start: 19:20
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jeanne Dielman\, 23\, quai du Commerce\, 1080 Bruxelles (1975)
+DTSTART;TZID=America/Los_Angeles:20270130T173000
+DTEND;TZID=America/Los_Angeles:20270130T211500
+DTSTAMP:20270131T013000Z
+UID:jeanne-dielman-23-quai-du-commerce-1080-bruxelles-2027-01-30-17:30:00-
+ 08:00
+DESCRIPTION:A singular work in film history\, Chantal Akerman’s Jeanne D
+ ielman\, 23\, quai du Commerce\, 1080 Bruxelles meticulously details\, wit
+ h a sense of impending doom\, the daily routine of a middle-aged widow—w
+ hose chores include making the beds\, cooking dinner for her son\, and tur
+ ning the occasional trick. In its enormous spareness\, Akerman’s film se
+ ems simple\, but it encompasses an entire world. Whether seen as an exacti
+ ng character study or one of cinema’s most hypnotic and complete depicti
+ ons of space and time\, Jeanne Dielman is an astonishing\, compelling movi
+ e experiment\, one that has been analyzed and argued over for decades.\n\n
+ Chantal Akerman\, France\, 1975\, 201 min\, in French with English subtitl
+ es\n\nhttps://nwfilmforum.org/films/jeanne-dielman-23-quai-du-commerce-108
+ 0-bruxelles/\n\nEstimated start: 17:50
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Jeanne Dielman\, 23\, quai du Commerce\, 1080 Bruxelles (1975)
+DTSTART;TZID=America/Los_Angeles:20270131T173000
+DTEND;TZID=America/Los_Angeles:20270131T211500
+DTSTAMP:20270201T013000Z
+UID:jeanne-dielman-23-quai-du-commerce-1080-bruxelles-2027-01-31-17:30:00-
+ 08:00
+DESCRIPTION:A singular work in film history\, Chantal Akerman’s Jeanne D
+ ielman\, 23\, quai du Commerce\, 1080 Bruxelles meticulously details\, wit
+ h a sense of impending doom\, the daily routine of a middle-aged widow—w
+ hose chores include making the beds\, cooking dinner for her son\, and tur
+ ning the occasional trick. In its enormous spareness\, Akerman’s film se
+ ems simple\, but it encompasses an entire world. Whether seen as an exacti
+ ng character study or one of cinema’s most hypnotic and complete depicti
+ ons of space and time\, Jeanne Dielman is an astonishing\, compelling movi
+ e experiment\, one that has been analyzed and argued over for decades.\n\n
+ Chantal Akerman\, France\, 1975\, 201 min\, in French with English subtitl
+ es\n\nhttps://nwfilmforum.org/films/jeanne-dielman-23-quai-du-commerce-108
+ 0-bruxelles/\n\nEstimated start: 17:50
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
@@ -1087,28 +1133,6 @@ DESCRIPTION:Having just been released from prison after his relationship w
  Vinegar Syndrome.\n\nHisayasu Satô\, Japan\, 1989\, 59 min\, in Japanese 
  with English subtitles\n\nhttps://nwfilmforum.org/films/muscle/\n\nEstimat
  ed start: 19:50
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:SFCS at 10: Moonlight (2016)
-DTSTART;TZID=America/Los_Angeles:20261209T190000
-DTEND;TZID=America/Los_Angeles:20261209T211500
-DTSTAMP:20261210T030000Z
-UID:sfcs-10-moonlight-2026-12-09-19:00:00-08:00
-DESCRIPTION:Special introduction by Timothy Hall of The People’s Critic
- \n\nA timeless story of human connection and self-discovery\, Moonlight ch
- ronicles the life of a young black man from childhood to adulthood as he s
- truggles to find his place in the world while growing up in a rough neighb
- orhood of Miami. At once a vital portrait of contemporary African-American
-  life and an intensely personal and poetic meditation on identity\, family
- \, friendship\, and love\, Moonlight is a groundbreaking piece of cinema t
- hat reverberates with deep compassion and universal truths. Anchored by ex
- traordinary performances from a tremendous ensemble cast\, Barry Jenkins
- ’s staggering\, singular vision is profoundly moving in its portrayal of
-  the moments\, people\, and unknowable forces that shape our lives and mak
- e us who we are.\n\nBarry Jenkins\, 2016\, United States\, 111 min\, in En
- glish\n\nhttps://nwfilmforum.org/films/sfcs-10-moonlight/\n\nEstimated sta
- rt: 19:20
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
@@ -1377,23 +1401,6 @@ DESCRIPTION:The Day She Returns follows actress Bae Jeongsu (Song Sunmi)\,
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Tokyo Godfathers (2003)
-DTSTART;TZID=America/Los_Angeles:20261208T193000
-DTEND;TZID=America/Los_Angeles:20261208T212500
-DTSTAMP:20261209T033000Z
-UID:tokyo-godfathers-2026-12-08-19:30:00-08:00
-DESCRIPTION:In modern-day Tokyo\, three homeless people’s lives are chan
- ged forever when they discover a baby girl at a garbage dump on Christmas 
- Eve. As the New Year fast approaches\, these three forgotten members of so
- ciety band together to solve the mystery of the abandoned child and the fa
- te of her parents. Along the way\, encounters with seemingly unrelated eve
- nts and people force them to confront their own haunted pasts\, as they le
- arn to face their future\, together.\n\nSatoshi Kon\, Japan\, 2003\, 92 mi
- n\, in Japanese with English subtitles\n\nhttps://nwfilmforum.org/films/to
- kyo-godfathers/\n\nEstimated start: 19:50
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Truth To Fiction: Mineshaft: The Cruising Murders
 DTSTART;TZID=America/Los_Angeles:20270204T190000
 DTEND;TZID=America/Los_Angeles:20270204T204500
@@ -1444,6 +1451,106 @@ DESCRIPTION:Interweaving the stories of three Black generational farmers t
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Ugly Cry
+DTSTART;TZID=America/Los_Angeles:20270128T193000
+DTEND;TZID=America/Los_Angeles:20270128T212500
+DTSTAMP:20270129T033000Z
+UID:ugly-cry-2027-01-28-19:30:00-08:00
+DESCRIPTION:When Delaney’s boyfriend leaves town to shoot a splashy zomb
+ ie movie\, she becomes obsessed with a character she’s auditioning for a
+ fter she learns the producers think she has an “ugly cry.” But when sh
+ e tries to make her cry prettier\, her performance suffers. Can she contor
+ t herself\, and her face\, to have the perfect cry?\n\nHer attempts to cha
+ nge herself cause Young Delaney to haunt her\, catapulting present- day De
+ laney deeper down the rabbit hole. She isolates herself and grows increasi
+ ngly delusional\, and interested in physical fixes to her acting problem. 
+ How can she make the world see her as she sees herself? How can she become
+  and become and become? She will become famous. Or die trying.\n\nEmily Ro
+ binson\, United States\, 2026\, 94 min\, in English\n\nhttps://nwfilmforum
+ .org/films/ugly-cry/\n\nEstimated start: 19:50
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ugly Cry
+DTSTART;TZID=America/Los_Angeles:20270129T190000
+DTEND;TZID=America/Los_Angeles:20270129T205500
+DTSTAMP:20270130T030000Z
+UID:ugly-cry-2027-01-29-19:00:00-08:00
+DESCRIPTION:When Delaney’s boyfriend leaves town to shoot a splashy zomb
+ ie movie\, she becomes obsessed with a character she’s auditioning for a
+ fter she learns the producers think she has an “ugly cry.” But when sh
+ e tries to make her cry prettier\, her performance suffers. Can she contor
+ t herself\, and her face\, to have the perfect cry?\n\nHer attempts to cha
+ nge herself cause Young Delaney to haunt her\, catapulting present- day De
+ laney deeper down the rabbit hole. She isolates herself and grows increasi
+ ngly delusional\, and interested in physical fixes to her acting problem. 
+ How can she make the world see her as she sees herself? How can she become
+  and become and become? She will become famous. Or die trying.\n\nEmily Ro
+ binson\, United States\, 2026\, 94 min\, in English\n\nhttps://nwfilmforum
+ .org/films/ugly-cry/\n\nEstimated start: 19:20
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ugly Cry
+DTSTART;TZID=America/Los_Angeles:20270130T150000
+DTEND;TZID=America/Los_Angeles:20270130T165500
+DTSTAMP:20270130T230000Z
+UID:ugly-cry-2027-01-30-15:00:00-08:00
+DESCRIPTION:When Delaney’s boyfriend leaves town to shoot a splashy zomb
+ ie movie\, she becomes obsessed with a character she’s auditioning for a
+ fter she learns the producers think she has an “ugly cry.” But when sh
+ e tries to make her cry prettier\, her performance suffers. Can she contor
+ t herself\, and her face\, to have the perfect cry?\n\nHer attempts to cha
+ nge herself cause Young Delaney to haunt her\, catapulting present- day De
+ laney deeper down the rabbit hole. She isolates herself and grows increasi
+ ngly delusional\, and interested in physical fixes to her acting problem. 
+ How can she make the world see her as she sees herself? How can she become
+  and become and become? She will become famous. Or die trying.\n\nEmily Ro
+ binson\, United States\, 2026\, 94 min\, in English\n\nhttps://nwfilmforum
+ .org/films/ugly-cry/\n\nEstimated start: 15:20
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ugly Cry
+DTSTART;TZID=America/Los_Angeles:20270131T150000
+DTEND;TZID=America/Los_Angeles:20270131T165500
+DTSTAMP:20270131T230000Z
+UID:ugly-cry-2027-01-31-15:00:00-08:00
+DESCRIPTION:When Delaney’s boyfriend leaves town to shoot a splashy zomb
+ ie movie\, she becomes obsessed with a character she’s auditioning for a
+ fter she learns the producers think she has an “ugly cry.” But when sh
+ e tries to make her cry prettier\, her performance suffers. Can she contor
+ t herself\, and her face\, to have the perfect cry?\n\nHer attempts to cha
+ nge herself cause Young Delaney to haunt her\, catapulting present- day De
+ laney deeper down the rabbit hole. She isolates herself and grows increasi
+ ngly delusional\, and interested in physical fixes to her acting problem. 
+ How can she make the world see her as she sees herself? How can she become
+  and become and become? She will become famous. Or die trying.\n\nEmily Ro
+ binson\, United States\, 2026\, 94 min\, in English\n\nhttps://nwfilmforum
+ .org/films/ugly-cry/\n\nEstimated start: 15:20
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Ugly Cry
+DTSTART;TZID=America/Los_Angeles:20270201T190000
+DTEND;TZID=America/Los_Angeles:20270201T205500
+DTSTAMP:20270202T030000Z
+UID:ugly-cry-2027-02-01-19:00:00-08:00
+DESCRIPTION:When Delaney’s boyfriend leaves town to shoot a splashy zomb
+ ie movie\, she becomes obsessed with a character she’s auditioning for a
+ fter she learns the producers think she has an “ugly cry.” But when sh
+ e tries to make her cry prettier\, her performance suffers. Can she contor
+ t herself\, and her face\, to have the perfect cry?\n\nHer attempts to cha
+ nge herself cause Young Delaney to haunt her\, catapulting present- day De
+ laney deeper down the rabbit hole. She isolates herself and grows increasi
+ ngly delusional\, and interested in physical fixes to her acting problem. 
+ How can she make the world see her as she sees herself? How can she become
+  and become and become? She will become famous. Or die trying.\n\nEmily Ro
+ binson\, United States\, 2026\, 94 min\, in English\n\nhttps://nwfilmforum
+ .org/films/ugly-cry/\n\nEstimated start: 19:20
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:WTF with STUFF - Fresh Kill (1994)
 DTSTART;TZID=America/Los_Angeles:20270120T190000
 DTEND;TZID=America/Los_Angeles:20270120T204000
@@ -1476,33 +1583,91 @@ DESCRIPTION:Back on the big screen for the first time in ages! Aardman Ani
  eetly absurd Oscar-winning shorts by visionary animator Nick Park. Full of
   stunning filmmaking and design\, clever writing and deep emotional beats
  \, this timeless program of claymation is for the kid in us all.\n\nA GRAN
- D DAY OUT (1989\, 25 mins.)\nTalented but unlucky inventor Wallace travels
-  with his loyal sidekick on a cheese-seeking moon quest.\n\nTHE WRONG TROU
- SERS (1993\, 30 mins.)\nWallace’s latest invention – a pair of “Tech
- no Trousers” – leads to danger from penguin supervillain Feathers McGr
- aw.\n\nA CLOSE SHAVE (1995\, 30 mins.)\nWallace has a new invention – a 
- Knit-O-Matic machine – and adventure looms as sheep are being rustled an
- d poor Gromit is framed. Keep your eyes peeled for Shaun the Sheep in his 
- big-screen debut!\n\nNick Park\, United Kingdom\, 1989-1995\, 85 min\, in 
- English\n\nhttps://nwfilmforum.org/films/wallace-gromit-the-classic-shorts
- -4k-restorations/\n\nEstimated start: 16:20
+ D DAY OUT (1989\, 25 mins.) Talented but unlucky inventor Wallace travels 
+ with his loyal sidekick on a cheese-seeking moon quest.\n\nTHE WRONG TROUS
+ ERS (1993\, 30 mins.) Wallace’s latest invention – a pair of “Techno
+  Trousers” – leads to danger from penguin supervillain Feathers McGraw
+ .\n\nA CLOSE SHAVE (1995\, 30 mins.) Wallace has a new invention – a Kni
+ t-O-Matic machine – and adventure looms as sheep are being rustled and p
+ oor Gromit is framed. Keep your eyes peeled for Shaun the Sheep in his big
+ -screen debut!\n\nNick Park\, United Kingdom\, 1989-1995\, 85 min\, in Eng
+ lish\n\nhttps://nwfilmforum.org/films/wallace-gromit-the-classic-shorts-4k
+ -restorations/\n\nEstimated start: 16:20
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Xanadu (1980)
-DTSTART;TZID=America/Los_Angeles:20261208T190000
-DTEND;TZID=America/Los_Angeles:20261208T210000
-DTSTAMP:20261209T030000Z
-UID:xanadu-2026-12-08-19:00:00-08:00
-DESCRIPTION:Struggling artist Sonny Malone (Michael Beck) is trapped in a 
- dull job painting album covers. He is instantly attracted to Kira (Olivia 
- Newton-John)\, an anonymous woman randomly photographed in the background 
- of one of his assignments\, but no one is able to identify her. Visiting t
- he auditorium where the cover was shot\, Sonny finds the mysterious beauty
- \, an ageless Greek muse\, who encourages him to team up with old-fashione
- d Danny McGuire (Gene Kelly) to build a roller-skating disco.\n\nRobert Gr
- eenwald\, United States\, 1980\, 96 min\, in English\n\nhttps://nwfilmforu
- m.org/films/xanadu/\n\nEstimated start: 19:20
+SUMMARY:Working Girls (1986)
+DTSTART;TZID=America/Los_Angeles:20270120T193000
+DTEND;TZID=America/Los_Angeles:20270120T212500
+DTSTAMP:20270121T033000Z
+UID:working-girls-2027-01-20-19:30:00-08:00
+DESCRIPTION:Sex work is portrayed with radical nonjudgment in Lizzie Borde
+ n’s immersive\, richly detailed look at the rhythms and rituals of socie
+ ty’s most stigmatized profession. Inspired by the experiences of the sex
+  workers Borden met while making her underground feminist landmark Born in
+  Flames\, Working Girls reveals the textures of a day in the life of Molly
+  (Louise Smith)\, a photographer working part-time in a Manhattan brothel
+ \, as she juggles a steady stream of clients\, balances relationships with
+  her coworkers with the demands of an ambitious madam\, and above all figh
+ ts to maintain her sense of self in a business in which the line between t
+ he personal and the professional is all too easily blurred. In viewing pro
+ stitution through the lens of labor\, Borden boldly desensationalizes the 
+ subject\, offering an empathetic\, humanizing\, often humorous depiction o
+ f women for whom this work is just another day at the office.\n\nNew 4K re
+ storation by the Criterion Collection and UCLA Film & Television Archive i
+ n conjunction with Sundance Institute.\n\nLizzie Borden\, United States\, 
+ 1986\, 93 min\, in English\n\nhttps://nwfilmforum.org/films/working-girls/
+ \n\nEstimated start: 19:50
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Working Girls (1986)
+DTSTART;TZID=America/Los_Angeles:20270121T193000
+DTEND;TZID=America/Los_Angeles:20270121T212500
+DTSTAMP:20270122T033000Z
+UID:working-girls-2027-01-21-19:30:00-08:00
+DESCRIPTION:Sex work is portrayed with radical nonjudgment in Lizzie Borde
+ n’s immersive\, richly detailed look at the rhythms and rituals of socie
+ ty’s most stigmatized profession. Inspired by the experiences of the sex
+  workers Borden met while making her underground feminist landmark Born in
+  Flames\, Working Girls reveals the textures of a day in the life of Molly
+  (Louise Smith)\, a photographer working part-time in a Manhattan brothel
+ \, as she juggles a steady stream of clients\, balances relationships with
+  her coworkers with the demands of an ambitious madam\, and above all figh
+ ts to maintain her sense of self in a business in which the line between t
+ he personal and the professional is all too easily blurred. In viewing pro
+ stitution through the lens of labor\, Borden boldly desensationalizes the 
+ subject\, offering an empathetic\, humanizing\, often humorous depiction o
+ f women for whom this work is just another day at the office.\n\nNew 4K re
+ storation by the Criterion Collection and UCLA Film & Television Archive i
+ n conjunction with Sundance Institute.\n\nLizzie Borden\, United States\, 
+ 1986\, 93 min\, in English\n\nhttps://nwfilmforum.org/films/working-girls/
+ \n\nEstimated start: 19:50
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Working Girls (1986)
+DTSTART;TZID=America/Los_Angeles:20270122T193000
+DTEND;TZID=America/Los_Angeles:20270122T212500
+DTSTAMP:20270123T033000Z
+UID:working-girls-2027-01-22-19:30:00-08:00
+DESCRIPTION:Sex work is portrayed with radical nonjudgment in Lizzie Borde
+ n’s immersive\, richly detailed look at the rhythms and rituals of socie
+ ty’s most stigmatized profession. Inspired by the experiences of the sex
+  workers Borden met while making her underground feminist landmark Born in
+  Flames\, Working Girls reveals the textures of a day in the life of Molly
+  (Louise Smith)\, a photographer working part-time in a Manhattan brothel
+ \, as she juggles a steady stream of clients\, balances relationships with
+  her coworkers with the demands of an ambitious madam\, and above all figh
+ ts to maintain her sense of self in a business in which the line between t
+ he personal and the professional is all too easily blurred. In viewing pro
+ stitution through the lens of labor\, Borden boldly desensationalizes the 
+ subject\, offering an empathetic\, humanizing\, often humorous depiction o
+ f women for whom this work is just another day at the office.\n\nNew 4K re
+ storation by the Criterion Collection and UCLA Film & Television Archive i
+ n conjunction with Sundance Institute.\n\nLizzie Borden\, United States\, 
+ 1986\, 93 min\, in English\n\nhttps://nwfilmforum.org/films/working-girls/
+ \n\nEstimated start: 19:50
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
