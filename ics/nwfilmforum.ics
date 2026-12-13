@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 Northwest Film Forum
 X-WR-CALNAME:🎬 Northwest Film Forum
-LAST-MODIFIED:20261212T155623Z
+LAST-MODIFIED:20261213T171629Z
 BEGIN:VEVENT
 SUMMARY:2026 Sundance Film Festival Short Film Tour
 DTSTART;TZID=America/Los_Angeles:20270104T190000
@@ -813,38 +813,6 @@ DESCRIPTION:The ANIMATION SHOW OF SHOWS – the premier North American sho
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:Can't Stop The Music (1980)
-DTSTART;TZID=America/Los_Angeles:20261212T163000
-DTEND;TZID=America/Los_Angeles:20261212T185500
-DTSTAMP:20261213T003000Z
-UID:cant-stop-the-music-2026-12-12-16:30:00-08:00
-DESCRIPTION:We know the classic hit (“hits” if you’re really in the 
- know)\, but do we know how The Village People actually became the icons th
- ey’re known to be? In Nancy Walker’s very loose biopic\, we see the gr
- adual and fantastic transformation of a dream into a well-dressed (and hig
- h energy) reality. Can’t Stop The Music\, while filled to the brim with 
- nonsense that only the American 80s could produce\, is a landmark of Ameri
- can pop music cinema\, celebrating macho men\, milkshakes\, and fearless f
- ashion.\n\nNancy Walker\, United States\, 1980\, 124 min\, in English\n\nh
- ttps://nwfilmforum.org/films/cant-stop-the-music/\n\nEstimated start: 16:5
- 0
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Castration Movie ⅗ Year of the Hyaena
-DTSTART;TZID=America/Los_Angeles:20261212T150000
-DTEND;TZID=America/Los_Angeles:20261212T203500
-DTSTAMP:20261212T230000Z
-UID:castration-movie-year-of-the-hyaena-2026-12-12-15:00:00-08:00
-DESCRIPTION:Castration Movie is a multi-part postmodern epic by visionary 
- auteur Louise Weard. ⅗ Year of the Hyaena contains part of one chapter.
- \n\nIn Chapter iii. Chastity No Exit Virtue Cuck\, Michaela (Louise Weard)
-  tries to be a good person.\n\nLouise Weard\, Canada\, 2026\, 311 min\, in
-  English\n\nhttps://nwfilmforum.org/films/castration-movie-year-of-the-hya
- ena/\n\nEstimated start: 15:20
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:Cruising (1980)
 DTSTART;TZID=America/Los_Angeles:20270205T191500
 DTEND;TZID=America/Los_Angeles:20270205T212000
@@ -1196,25 +1164,6 @@ DESCRIPTION:Set amidst the burgeoning Seattle alternative music scene of t
   backing band\, Citizen Dick.\n\nCameron Crowe\, United States\, 1992\, 99
   min\, in English\n\nhttps://nwfilmforum.org/films/singles/\n\nEstimated s
  tart: 18:50
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:The Apple (1980)
-DTSTART;TZID=America/Los_Angeles:20261212T193000
-DTEND;TZID=America/Los_Angeles:20261212T213000
-DTSTAMP:20261213T033000Z
-UID:the-apple-2026-12-12-19:30:00-08:00
-DESCRIPTION:Have you always wished that Adam and Eve had their chance to s
- hine on America’s Got Talent? The Apple is just the movie for you! Follo
- wing the trials and tribulations of siblings Bibi and Alphie as they navig
- ate the deeply corrupt music industry in the distant future of 1994\, The 
- Apple is a fable that warns us all of the dangers that await when we unque
- stionably put stickers on our heads. Featuring sets\, costumes\, and produ
- ctions that far surpass any other aspect of this film\, The Apple is a mus
- ical that proves anyone can make a movie\, especially if they can blow eno
- ugh money on everything to make it pretty.\n\nMenahem Golan\, United State
- s & Germany\, 1980\, 97 min\, in English\n\nhttps://nwfilmforum.org/films/
- the-apple/\n\nEstimated start: 19:50
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
@@ -1587,6 +1536,31 @@ DESCRIPTION:When Delaney’s boyfriend leaves town to shoot a splashy zomb
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Unstreamable - The Taste of Tea (2004)
+DTSTART;TZID=America/Los_Angeles:20270219T190000
+DTEND;TZID=America/Los_Angeles:20270219T214500
+DTSTAMP:20270220T030000Z
+UID:unstreamable-the-taste-of-tea-2027-02-19-19:00:00-08:00
+DESCRIPTION:The pristine image of the Japanese family is turned on its ube
+ r-polite head with surreal aplomb in this far out collection of hilarious 
+ vignettes. Set in the languid countryside\, mom is an eccentric artist who
+  eschews household chores for an animation project with occasional help fr
+ om crazy grandpa. Meanwhile dad is just your everyday hypnotherapist. Thei
+ r teenaged son suffers from hangups about the opposite sex while his littl
+ e sister must contend with a doppelganger. Uncle is a groovy music produce
+ r on a respite whose ghostly past experiences still haunt him. Maverick di
+ rector Katsuhito Ishii (who created the animated sequence in Kill Bill: Vo
+ lume 1) pulled out all the stops for this endearing outré take on the Jap
+ anese psyche. Replete with non-stop irreverent gags\, anime digressions\, 
+ musical numbers and candy-coated lysergic passages\, The Taste of Tea is\,
+  “a true delight that elevates feel-good cinema to a whole new level and
+  charms from start to finish” (Screen Anarchy).\n\nKatsuhito Ishii\, 200
+ 4\, United States\, 143 min\, in Japanese with English subtitles\n\nhttps:
+ //nwfilmforum.org/films/unstreamable-the-taste-of-tea/\n\nEstimated start:
+  19:20
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:WTF with STUFF - Fresh Kill (1994)
 DTSTART;TZID=America/Los_Angeles:20270120T190000
 DTEND;TZID=America/Los_Angeles:20270120T204000
@@ -1704,23 +1678,6 @@ DESCRIPTION:Sex work is portrayed with radical nonjudgment in Lizzie Borde
  n conjunction with Sundance Institute.\n\nLizzie Borden\, United States\, 
  1986\, 93 min\, in English\n\nhttps://nwfilmforum.org/films/working-girls/
  \n\nEstimated start: 19:50
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Xanadu (1980)
-DTSTART;TZID=America/Los_Angeles:20261212T140000
-DTEND;TZID=America/Los_Angeles:20261212T160000
-DTSTAMP:20261212T220000Z
-UID:xanadu-2026-12-12-14:00:00-08:00
-DESCRIPTION:Struggling artist Sonny Malone (Michael Beck) is trapped in a 
- dull job painting album covers. He is instantly attracted to Kira (Olivia 
- Newton-John)\, an anonymous woman randomly photographed in the background 
- of one of his assignments\, but no one is able to identify her. Visiting t
- he auditorium where the cover was shot\, Sonny finds the mysterious beauty
- \, an ageless Greek muse\, who encourages him to team up with old-fashione
- d Danny McGuire (Gene Kelly) to build a roller-skating disco.\n\nRobert Gr
- eenwald\, United States\, 1980\, 96 min\, in English\n\nhttps://nwfilmforu
- m.org/films/xanadu/\n\nEstimated start: 14:20
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
