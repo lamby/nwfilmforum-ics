@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 Northwest Film Forum
 X-WR-CALNAME:🎬 Northwest Film Forum
-LAST-MODIFIED:20261213T171629Z
+LAST-MODIFIED:20261215T171403Z
 BEGIN:VEVENT
 SUMMARY:2026 Sundance Film Festival Short Film Tour
 DTSTART;TZID=America/Los_Angeles:20270104T190000
@@ -961,12 +961,12 @@ DESCRIPTION:“In DOG STAR MAN the film itself becomes a dance of editing
  and moves as the best silent actors do with their physical movements with 
  arm\, leg\, to tongue and face …. The film breathes and is an organic an
  d surging thing … it is a colossal lyrical adventure-dance of image in e
- very variation of color.” \n– Michael McClure\, Artforum\n\nStan Brakh
- age’s landmark anthology film Dog Star Man is nothing short of a masterp
- iece. Depicting\, in part\, the journey of a woodsman to chop down a tree 
- in the snow with his canine companion\, Dog Star Man manages to transcend 
- the everyday and become a cosmological experience that had not been put to
-  film up to that point.\n\nImages sourced from By Brakhage: An Anthology\n
+ very variation of color.”  – Michael McClure\, Artforum\n\nStan Brakha
+ ge’s landmark anthology film Dog Star Man is nothing short of a masterpi
+ ece. Depicting\, in part\, the journey of a woodsman to chop down a tree i
+ n the snow with his canine companion\, Dog Star Man manages to transcend t
+ he everyday and become a cosmological experience that had not been put to 
+ film up to that point.\n\nImages sourced from By Brakhage: An Anthology\n
  \nStan Brakhage\, United States\, 1964\, 75 min\, silent\n\nhttps://nwfilm
  forum.org/films/dog-star-man/\n\nEstimated start: 19:20
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
@@ -1167,25 +1167,6 @@ DESCRIPTION:Set amidst the burgeoning Seattle alternative music scene of t
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
-SUMMARY:The Apple (1980)
-DTSTART;TZID=America/Los_Angeles:20261213T150000
-DTEND;TZID=America/Los_Angeles:20261213T170000
-DTSTAMP:20261213T230000Z
-UID:the-apple-2026-12-13-15:00:00-08:00
-DESCRIPTION:Have you always wished that Adam and Eve had their chance to s
- hine on America’s Got Talent? The Apple is just the movie for you! Follo
- wing the trials and tribulations of siblings Bibi and Alphie as they navig
- ate the deeply corrupt music industry in the distant future of 1994\, The 
- Apple is a fable that warns us all of the dangers that await when we unque
- stionably put stickers on our heads. Featuring sets\, costumes\, and produ
- ctions that far surpass any other aspect of this film\, The Apple is a mus
- ical that proves anyone can make a movie\, especially if they can blow eno
- ugh money on everything to make it pretty.\n\nMenahem Golan\, United State
- s & Germany\, 1980\, 97 min\, in English\n\nhttps://nwfilmforum.org/films/
- the-apple/\n\nEstimated start: 15:20
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
 SUMMARY:The Day She Returns
 DTSTART;TZID=America/Los_Angeles:20270104T193000
 DTEND;TZID=America/Los_Angeles:20270104T211500
@@ -1383,6 +1364,160 @@ DESCRIPTION:The Day She Returns follows actress Bae Jeongsu (Song Sunmi)\,
  ions\, and a gently unfolding sense of time.\n\nHong Sang-soo\, South Kore
  a\, 2026\, 84 min\, in Korean with English subtitles\n\nhttps://nwfilmforu
  m.org/films/the-day-she-returns/\n\nEstimated start: 19:50
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toronto Apartment
+DTSTART;TZID=America/Los_Angeles:20270129T193000
+DTEND;TZID=America/Los_Angeles:20270129T210000
+DTSTAMP:20270130T033000Z
+UID:toronto-apartment-2027-01-29-19:30:00-08:00
+DESCRIPTION:“Dumped and left with an apartment he can’t afford anymore
+ \, Toronto tenant Lock hatches a scheme: sublease his unit for an hour or 
+ two at a time. Before long\, his ‘community space’ is a smashing succe
+ ss and becomes a hub for the city’s musicians\, dating groups and clande
+ stine terrorist cells\, all while Lock rakes in the dough. However\, after
+  a potential subleaser who wants to install a green screen catches his eye
+ \, Lock has to decide if he’s really a community space provider or just 
+ another exploitative landlord.”\n\n“Comedy gold” – The Hollywood R
+ eporter\n\n“A hilarious comedy about our local affordable housing crisis
+  whose tone and style is like the exact midpoint between Woody Allen and J
+ erry Lewis. If it plays at an underground film festival near you\, seek it
+  out.” – Will Sloan\, Sight and Sound\, Best Films of 2026\n\nTristan 
+ Wheeler\, Canada\, 2026\, 70 min\, in English\n\nhttps://nwfilmforum.org/f
+ ilms/toronto-apartment/\n\nEstimated start: 19:50
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toronto Apartment
+DTSTART;TZID=America/Los_Angeles:20270130T153000
+DTEND;TZID=America/Los_Angeles:20270130T170000
+DTSTAMP:20270130T233000Z
+UID:toronto-apartment-2027-01-30-15:30:00-08:00
+DESCRIPTION:“Dumped and left with an apartment he can’t afford anymore
+ \, Toronto tenant Lock hatches a scheme: sublease his unit for an hour or 
+ two at a time. Before long\, his ‘community space’ is a smashing succe
+ ss and becomes a hub for the city’s musicians\, dating groups and clande
+ stine terrorist cells\, all while Lock rakes in the dough. However\, after
+  a potential subleaser who wants to install a green screen catches his eye
+ \, Lock has to decide if he’s really a community space provider or just 
+ another exploitative landlord.”\n\n“Comedy gold” – The Hollywood R
+ eporter\n\n“A hilarious comedy about our local affordable housing crisis
+  whose tone and style is like the exact midpoint between Woody Allen and J
+ erry Lewis. If it plays at an underground film festival near you\, seek it
+  out.” – Will Sloan\, Sight and Sound\, Best Films of 2026\n\nTristan 
+ Wheeler\, Canada\, 2026\, 70 min\, in English\n\nhttps://nwfilmforum.org/f
+ ilms/toronto-apartment/\n\nEstimated start: 15:50
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toronto Apartment
+DTSTART;TZID=America/Los_Angeles:20270130T174500
+DTEND;TZID=America/Los_Angeles:20270130T191500
+DTSTAMP:20270131T014500Z
+UID:toronto-apartment-2027-01-30-17:45:00-08:00
+DESCRIPTION:“Dumped and left with an apartment he can’t afford anymore
+ \, Toronto tenant Lock hatches a scheme: sublease his unit for an hour or 
+ two at a time. Before long\, his ‘community space’ is a smashing succe
+ ss and becomes a hub for the city’s musicians\, dating groups and clande
+ stine terrorist cells\, all while Lock rakes in the dough. However\, after
+  a potential subleaser who wants to install a green screen catches his eye
+ \, Lock has to decide if he’s really a community space provider or just 
+ another exploitative landlord.”\n\n“Comedy gold” – The Hollywood R
+ eporter\n\n“A hilarious comedy about our local affordable housing crisis
+  whose tone and style is like the exact midpoint between Woody Allen and J
+ erry Lewis. If it plays at an underground film festival near you\, seek it
+  out.” – Will Sloan\, Sight and Sound\, Best Films of 2026\n\nTristan 
+ Wheeler\, Canada\, 2026\, 70 min\, in English\n\nhttps://nwfilmforum.org/f
+ ilms/toronto-apartment/\n\nEstimated start: 18:05
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toronto Apartment
+DTSTART;TZID=America/Los_Angeles:20270130T193000
+DTEND;TZID=America/Los_Angeles:20270130T210000
+DTSTAMP:20270131T033000Z
+UID:toronto-apartment-2027-01-30-19:30:00-08:00
+DESCRIPTION:“Dumped and left with an apartment he can’t afford anymore
+ \, Toronto tenant Lock hatches a scheme: sublease his unit for an hour or 
+ two at a time. Before long\, his ‘community space’ is a smashing succe
+ ss and becomes a hub for the city’s musicians\, dating groups and clande
+ stine terrorist cells\, all while Lock rakes in the dough. However\, after
+  a potential subleaser who wants to install a green screen catches his eye
+ \, Lock has to decide if he’s really a community space provider or just 
+ another exploitative landlord.”\n\n“Comedy gold” – The Hollywood R
+ eporter\n\n“A hilarious comedy about our local affordable housing crisis
+  whose tone and style is like the exact midpoint between Woody Allen and J
+ erry Lewis. If it plays at an underground film festival near you\, seek it
+  out.” – Will Sloan\, Sight and Sound\, Best Films of 2026\n\nTristan 
+ Wheeler\, Canada\, 2026\, 70 min\, in English\n\nhttps://nwfilmforum.org/f
+ ilms/toronto-apartment/\n\nEstimated start: 19:50
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toronto Apartment
+DTSTART;TZID=America/Los_Angeles:20270131T153000
+DTEND;TZID=America/Los_Angeles:20270131T170000
+DTSTAMP:20270131T233000Z
+UID:toronto-apartment-2027-01-31-15:30:00-08:00
+DESCRIPTION:“Dumped and left with an apartment he can’t afford anymore
+ \, Toronto tenant Lock hatches a scheme: sublease his unit for an hour or 
+ two at a time. Before long\, his ‘community space’ is a smashing succe
+ ss and becomes a hub for the city’s musicians\, dating groups and clande
+ stine terrorist cells\, all while Lock rakes in the dough. However\, after
+  a potential subleaser who wants to install a green screen catches his eye
+ \, Lock has to decide if he’s really a community space provider or just 
+ another exploitative landlord.”\n\n“Comedy gold” – The Hollywood R
+ eporter\n\n“A hilarious comedy about our local affordable housing crisis
+  whose tone and style is like the exact midpoint between Woody Allen and J
+ erry Lewis. If it plays at an underground film festival near you\, seek it
+  out.” – Will Sloan\, Sight and Sound\, Best Films of 2026\n\nTristan 
+ Wheeler\, Canada\, 2026\, 70 min\, in English\n\nhttps://nwfilmforum.org/f
+ ilms/toronto-apartment/\n\nEstimated start: 15:50
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toronto Apartment
+DTSTART;TZID=America/Los_Angeles:20270131T174500
+DTEND;TZID=America/Los_Angeles:20270131T191500
+DTSTAMP:20270201T014500Z
+UID:toronto-apartment-2027-01-31-17:45:00-08:00
+DESCRIPTION:“Dumped and left with an apartment he can’t afford anymore
+ \, Toronto tenant Lock hatches a scheme: sublease his unit for an hour or 
+ two at a time. Before long\, his ‘community space’ is a smashing succe
+ ss and becomes a hub for the city’s musicians\, dating groups and clande
+ stine terrorist cells\, all while Lock rakes in the dough. However\, after
+  a potential subleaser who wants to install a green screen catches his eye
+ \, Lock has to decide if he’s really a community space provider or just 
+ another exploitative landlord.”\n\n“Comedy gold” – The Hollywood R
+ eporter\n\n“A hilarious comedy about our local affordable housing crisis
+  whose tone and style is like the exact midpoint between Woody Allen and J
+ erry Lewis. If it plays at an underground film festival near you\, seek it
+  out.” – Will Sloan\, Sight and Sound\, Best Films of 2026\n\nTristan 
+ Wheeler\, Canada\, 2026\, 70 min\, in English\n\nhttps://nwfilmforum.org/f
+ ilms/toronto-apartment/\n\nEstimated start: 18:05
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Toronto Apartment
+DTSTART;TZID=America/Los_Angeles:20270131T193000
+DTEND;TZID=America/Los_Angeles:20270131T210000
+DTSTAMP:20270201T033000Z
+UID:toronto-apartment-2027-01-31-19:30:00-08:00
+DESCRIPTION:“Dumped and left with an apartment he can’t afford anymore
+ \, Toronto tenant Lock hatches a scheme: sublease his unit for an hour or 
+ two at a time. Before long\, his ‘community space’ is a smashing succe
+ ss and becomes a hub for the city’s musicians\, dating groups and clande
+ stine terrorist cells\, all while Lock rakes in the dough. However\, after
+  a potential subleaser who wants to install a green screen catches his eye
+ \, Lock has to decide if he’s really a community space provider or just 
+ another exploitative landlord.”\n\n“Comedy gold” – The Hollywood R
+ eporter\n\n“A hilarious comedy about our local affordable housing crisis
+  whose tone and style is like the exact midpoint between Woody Allen and J
+ erry Lewis. If it plays at an underground film festival near you\, seek it
+  out.” – Will Sloan\, Sight and Sound\, Best Films of 2026\n\nTristan 
+ Wheeler\, Canada\, 2026\, 70 min\, in English\n\nhttps://nwfilmforum.org/f
+ ilms/toronto-apartment/\n\nEstimated start: 19:50
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
@@ -1593,16 +1728,16 @@ DESCRIPTION:Back on the big screen for the first time in ages! Aardman Ani
  eetly absurd Oscar-winning shorts by visionary animator Nick Park. Full of
   stunning filmmaking and design\, clever writing and deep emotional beats
  \, this timeless program of claymation is for the kid in us all.\n\nA GRAN
- D DAY OUT (1989\, 25 mins.)\nTalented but unlucky inventor Wallace travels
-  with his loyal sidekick on a cheese-seeking moon quest.\n\nTHE WRONG TROU
- SERS (1993\, 30 mins.)\nWallace’s latest invention – a pair of “Tech
- no Trousers” – leads to danger from penguin supervillain Feathers McGr
- aw.\n\nA CLOSE SHAVE (1995\, 30 mins.)\nWallace has a new invention – a 
- Knit-O-Matic machine – and adventure looms as sheep are being rustled an
- d poor Gromit is framed. Keep your eyes peeled for Shaun the Sheep in his 
- big-screen debut!\n\nNick Park\, United Kingdom\, 1989-1995\, 85 min\, in 
- English\n\nhttps://nwfilmforum.org/films/wallace-gromit-the-classic-shorts
- -4k-restorations/\n\nEstimated start: 16:20
+ D DAY OUT (1989\, 25 mins.) Talented but unlucky inventor Wallace travels 
+ with his loyal sidekick on a cheese-seeking moon quest.\n\nTHE WRONG TROUS
+ ERS (1993\, 30 mins.) Wallace’s latest invention – a pair of “Techno
+  Trousers” – leads to danger from penguin supervillain Feathers McGraw
+ .\n\nA CLOSE SHAVE (1995\, 30 mins.) Wallace has a new invention – a Kni
+ t-O-Matic machine – and adventure looms as sheep are being rustled and p
+ oor Gromit is framed. Keep your eyes peeled for Shaun the Sheep in his big
+ -screen debut!\n\nNick Park\, United Kingdom\, 1989-1995\, 85 min\, in Eng
+ lish\n\nhttps://nwfilmforum.org/films/wallace-gromit-the-classic-shorts-4k
+ -restorations/\n\nEstimated start: 16:20
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
@@ -1678,23 +1813,6 @@ DESCRIPTION:Sex work is portrayed with radical nonjudgment in Lizzie Borde
  n conjunction with Sundance Institute.\n\nLizzie Borden\, United States\, 
  1986\, 93 min\, in English\n\nhttps://nwfilmforum.org/films/working-girls/
  \n\nEstimated start: 19:50
-LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
-END:VEVENT
-BEGIN:VEVENT
-SUMMARY:Xanadu (1980)
-DTSTART;TZID=America/Los_Angeles:20261213T153000
-DTEND;TZID=America/Los_Angeles:20261213T173000
-DTSTAMP:20261213T233000Z
-UID:xanadu-2026-12-13-15:30:00-08:00
-DESCRIPTION:Struggling artist Sonny Malone (Michael Beck) is trapped in a 
- dull job painting album covers. He is instantly attracted to Kira (Olivia 
- Newton-John)\, an anonymous woman randomly photographed in the background 
- of one of his assignments\, but no one is able to identify her. Visiting t
- he auditorium where the cover was shot\, Sonny finds the mysterious beauty
- \, an ageless Greek muse\, who encourages him to team up with old-fashione
- d Danny McGuire (Gene Kelly) to build a roller-skating disco.\n\nRobert Gr
- eenwald\, United States\, 1980\, 96 min\, in English\n\nhttps://nwfilmforu
- m.org/films/xanadu/\n\nEstimated start: 15:50
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 END:VCALENDAR
