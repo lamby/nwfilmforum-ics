@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 Northwest Film Forum
 X-WR-CALNAME:🎬 Northwest Film Forum
-LAST-MODIFIED:20261226T004423Z
+LAST-MODIFIED:20261226T175100Z
 BEGIN:VEVENT
 SUMMARY:2026 Sundance Film Festival Short Film Tour
 DTSTART;TZID=America/Los_Angeles:20270104T190000
@@ -1539,6 +1539,25 @@ DESCRIPTION:Mineshaft: The Cruising Murders peels back the layers of contr
  iemaking\, and LGBTQ+ resistance collide.\n\nJeffrey Schwarz\, United Stat
  es\, 2026\, 85 min\, in English\n\nhttps://nwfilmforum.org/films/truth-to-
  fiction-mineshaft-the-cruising-murders/\n\nEstimated start: 19:20
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Truth To Fiction: Newtok (2021)
+DTSTART;TZID=America/Los_Angeles:20270304T190000
+DTEND;TZID=America/Los_Angeles:20270304T205500
+DTSTAMP:20270305T030000Z
+UID:truth-to-fiction-newtok-2027-03-04-19:00:00-08:00
+DESCRIPTION:Water will erase Newtok\, Alaska. Built on a delta at the edge
+  of the Bering Sea\, the tiny Yup’ik village has been dealing with melti
+ ng permafrost\, river erosion and decaying infrastructure for decades. To 
+ keep their culture and community intact\, the 360 Yup’ik residents must 
+ relocate their entire village to stable ground upriver while facing a fede
+ ral government that has failed to take appropriate action to combat climat
+ e change. In moving their village\, they will become some of America’s f
+ irst 21st century climate refugees. It is a verité portrait of a village 
+ seeking justice in the face of climate disaster.\n\nAndrew Burton\, United
+  States\, 2021\, 93 min\, in English\n\nhttps://nwfilmforum.org/films/trut
+ h-to-fiction-newtok/\n\nEstimated start: 19:20
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
