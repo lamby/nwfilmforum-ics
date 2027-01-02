@@ -3,7 +3,7 @@ VERSION:2.0
 PRODID:-//icalendar//mxm.dk//
 NAME:🎬 Northwest Film Forum
 X-WR-CALNAME:🎬 Northwest Film Forum
-LAST-MODIFIED:20261231T175029Z
+LAST-MODIFIED:20270102T165643Z
 BEGIN:VEVENT
 SUMMARY:2026 Sundance Film Festival Short Film Tour
 DTSTART;TZID=America/Los_Angeles:20270104T190000
@@ -972,6 +972,58 @@ DESCRIPTION:“In DOG STAR MAN the film itself becomes a dance of editing
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
+SUMMARY:Every Contact Leaves a Trace
+DTSTART;TZID=America/Los_Angeles:20270311T190000
+DTEND;TZID=America/Los_Angeles:20270311T204500
+DTSTAMP:20270312T030000Z
+UID:every-contact-leaves-a-trace-2027-03-11-19:00:00-08:00
+DESCRIPTION:“For most of my adult life\,” director Lynne Sachs writes
+ \, “I’ve collected business cards strangers have pulled from their wal
+ lets and placed in my hand. I sometimes remember the precise moment they w
+ ere offered to me\, other times they are a mystery.”\n\nIn EVERY CONTACT
+  LEAVES A TRACE\, Sachs shuffles and sorts her hundreds of cards\, chooses
+  seven\, and decides to contact their owners and film their encounters. Wh
+ at follows is a years-long journey to trace the imprint left by Sachs’s 
+ contact with these people — including her hairstylist\, a Chinese filmma
+ ker and festival programmer\, her former therapist\, and a textile artist 
+ whose designs inspire the illustrations and animations that punctuate the 
+ film.\n\nBut EVERY CONTACT LEAVES A TRACE is not a “where are they now
+ ” film. Instead\, it’s a sometimes playful meditation on memory\, real
+ ity\, and forgetting. Ultimately\, it’s not just about the encounters. I
+ t’s about Sachs herself\, and who she is and has been\, as a person and 
+ a filmmaker.\n\nAs the International Documentary Festival Amsterdam (IDFA)
+  writes\, through her “warm\, contemplative voice-over and playful visua
+ l invention\, Sachs weaves countless faces and voices into a patchwork of 
+ connections. These encounters—whether forgotten or remembered\, faint or
+  vivid—have become part of her being.”\n\nLynne Sachs\, United States
+ \, 2026\, 83 min\, in English\n\nhttps://nwfilmforum.org/films/every-conta
+ ct-leaves-a-trace/\n\nEstimated start: 19:20
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
+SUMMARY:Film About A Father Who (2020)
+DTSTART;TZID=America/Los_Angeles:20270310T193000
+DTEND;TZID=America/Los_Angeles:20270310T210500
+DTSTAMP:20270311T033000Z
+UID:film-about-a-father-who-2027-03-10-19:30:00-08:00
+DESCRIPTION:Over a period of 35 years between 1984 and 2019\, filmmaker Ly
+ nne Sachs shot 8 mm and 16mm film\, videotape and digital images of her fa
+ ther\, Ira Sachs Sr.\, a bon vivant and pioneering businessman from Park C
+ ity\, Utah. Film About a Father Who is her attempt to understand the web t
+ hat connects a child to her parent and a sister to her siblings.\n\nWith a
+  nod to the Cubist renderings of a face\, Sachs’ cinematic exploration o
+ f her father offers simultaneous\, sometimes contradictory\, views of one 
+ seemingly unknowable man who is publicly the uninhibited center of the fra
+ me yet privately ensconced in secrets. With this meditation on fatherhood 
+ and masculinity\, Sachs allows herself and her audience to see beneath the
+  surface of the skin\, beyond the projected reality. As the startling fact
+ s mount\, she discovers more about her father than she had ever hoped to r
+ eveal.\n\nLynne Sachs\, United States\, 2020\, 74 min\, in English\n\nhttp
+ s://nwfilmforum.org/films/film-about-a-father-who/\n\nEstimated start: 19:
+ 50
+LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
+END:VEVENT
+BEGIN:VEVENT
 SUMMARY:Jeanne Dielman\, 23\, quai du Commerce\, 1080 Bruxelles (1975)
 DTSTART;TZID=America/Los_Angeles:20270130T173000
 DTEND;TZID=America/Los_Angeles:20270130T211500
@@ -1769,16 +1821,16 @@ DESCRIPTION:Back on the big screen for the first time in ages! Aardman Ani
  eetly absurd Oscar-winning shorts by visionary animator Nick Park. Full of
   stunning filmmaking and design\, clever writing and deep emotional beats
  \, this timeless program of claymation is for the kid in us all.\n\nA GRAN
- D DAY OUT (1989\, 25 mins.)\nTalented but unlucky inventor Wallace travels
-  with his loyal sidekick on a cheese-seeking moon quest.\n\nTHE WRONG TROU
- SERS (1993\, 30 mins.)\nWallace’s latest invention – a pair of “Tech
- no Trousers” – leads to danger from penguin supervillain Feathers McGr
- aw.\n\nA CLOSE SHAVE (1995\, 30 mins.)\nWallace has a new invention – a 
- Knit-O-Matic machine – and adventure looms as sheep are being rustled an
- d poor Gromit is framed. Keep your eyes peeled for Shaun the Sheep in his 
- big-screen debut!\n\nNick Park\, United Kingdom\, 1989-1995\, 85 min\, in 
- English\n\nhttps://nwfilmforum.org/films/wallace-gromit-the-classic-shorts
- -4k-restorations/\n\nEstimated start: 16:20
+ D DAY OUT (1989\, 25 mins.) Talented but unlucky inventor Wallace travels 
+ with his loyal sidekick on a cheese-seeking moon quest.\n\nTHE WRONG TROUS
+ ERS (1993\, 30 mins.) Wallace’s latest invention – a pair of “Techno
+  Trousers” – leads to danger from penguin supervillain Feathers McGraw
+ .\n\nA CLOSE SHAVE (1995\, 30 mins.) Wallace has a new invention – a Kni
+ t-O-Matic machine – and adventure looms as sheep are being rustled and p
+ oor Gromit is framed. Keep your eyes peeled for Shaun the Sheep in his big
+ -screen debut!\n\nNick Park\, United Kingdom\, 1989-1995\, 85 min\, in Eng
+ lish\n\nhttps://nwfilmforum.org/films/wallace-gromit-the-classic-shorts-4k
+ -restorations/\n\nEstimated start: 16:20
 LOCATION:Northwest Film Forum\, 1515 12th Ave\, Seattle\, WA 98122
 END:VEVENT
 BEGIN:VEVENT
